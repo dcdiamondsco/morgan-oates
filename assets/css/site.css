@@ -1718,5 +1718,5 @@ html:has(.astage) .header--over~footer.footer--compact{position:relative!importa
 .aalso strong{font-weight:600;color:var(--ink)}.agal{padding-bottom:clamp(2rem,5vw,3.5rem)}.aalso{padding-top:0}
 .nav__sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
 .nav__has-sub.is-open .nav__sub{opacity:1;visibility:visible;transform:none}
-html body .header--over .nav .nav__sub a,html body .header--over .nav .nav__sub a:hover,html body .header--over .nav .nav__sub a:focus-visible{color:var(--ink)!important;opacity:1!important}
-html body .header--over .nav .nav__sub a:hover{background:var(--stone)}
+html body .header--over .nav .nav__sub a{color:#f6ebd0!important;opacity:1!important;background:none}
+html body .header--over .nav .nav__sub a:hover,html body .header--over .nav .nav__sub a:focus-visible{color:#2e2118!important;background:#ebdfc8}
