@@ -204,3 +204,16 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.
   show(0); start();
 }());
 
+
+/* Areas menu: open on tap/keyboard where hover is unavailable */
+(function () {
+  var li = document.querySelector('.nav__has-sub'); if (!li) return;
+  var a = li.querySelector('.nav__areas');
+  a.setAttribute('aria-haspopup', 'true'); a.setAttribute('aria-expanded', 'false');
+  var set = function (o) { li.classList.toggle('is-open', o); a.setAttribute('aria-expanded', String(o)); };
+  a.addEventListener('click', function (e) {
+    if (window.matchMedia('(hover: none)').matches && window.matchMedia('(min-width: 900px)').matches && !li.classList.contains('is-open')) { e.preventDefault(); set(true); }
+  });
+  document.addEventListener('click', function (e) { if (!li.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); a.focus(); } });
+})();

@@ -1716,3 +1716,5 @@ html:has(.astage) .header--over~footer.footer--compact{position:relative!importa
 
 .agal{padding-top:clamp(2.5rem,6vw,5rem)}
 .aalso strong{font-weight:600;color:var(--ink)}.agal{padding-bottom:clamp(2rem,5vw,3.5rem)}.aalso{padding-top:0}
+.nav__sub::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.nav__has-sub.is-open .nav__sub{opacity:1;visibility:visible;transform:none}
