@@ -61,3 +61,8 @@ Not done, by instruction. When approved: `LAUNCH=1 node build.mjs` after `fetch-
 ## Area pages restyle
 - Oxfordshire, Swindon, Wokingham and London now use the same photo-led hero as the Cotswolds page. No image captions or credits; soil and tree commentary cut to one short ground sentence per page.
 - `g-main-green-3-1536x1024.jpg` is a corrupt source file (bottom half blank) and is not used. Check other uses before launch.
+
+## New area-page photography (Dec 2026)
+- Hero and tile photos on the Oxfordshire, Swindon, Wokingham and London pages come from three project folders David supplied (Barrowgate Rd, 3 Peak Crescent, 22 West Side). Files are `assets/photos/area-*`.
+- Confirm with Dan: Morgan Oates built these gardens and may use the photos (photographer/designer credit and permission), and which projects can be named. Alt text is deliberately generic and names no locations.
+- Priory Rd, Kew zip was over 400MB and could not be read; not yet reviewed.
