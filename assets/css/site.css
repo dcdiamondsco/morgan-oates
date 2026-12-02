@@ -1720,3 +1720,7 @@ html:has(.astage) .header--over~footer.footer--compact{position:relative!importa
 .nav__has-sub.is-open .nav__sub{opacity:1;visibility:visible;transform:none}
 html body .header--over .nav .nav__sub a{color:#f6ebd0!important;opacity:1!important;background:none}
 html body .header--over .nav .nav__sub a:hover,html body .header--over .nav .nav__sub a:focus-visible{color:#2e2118!important;background:#ebdfc8}
+
+.apns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.4rem,3vw,3rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+.apn{border-top:1px solid var(--rule);padding-top:1.1rem}.apn h2{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:0 0 .6rem}.apn p{margin:0 0 .9rem;line-height:1.6;max-width:36ch}.apn a{font-weight:600}
+@media (max-width:760px){.apns{grid-template-columns:1fr}.apn p{max-width:none}}

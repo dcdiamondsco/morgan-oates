@@ -354,6 +354,7 @@ for (const ar of areas) {
     body: `${stage}
 <div class="abody">
 <div class="wrap agal">${band}</div>
+<section class="wrap apns">${ar.panels.map((q) => `<div class="apn"><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a href="${href(q.href)}">${esc(q.link)}</a></div>`).join('')}</section>
 <nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
 </div>
 ${cta(ar.ctaHead)}`
@@ -420,7 +421,7 @@ add('west-london-landscape-gardeners', layout({
   </article>`).join('')}
  </div>
  <div class="wrap about__in about__more">
-  <section class="apanel" aria-labelledby="crew-h"><h2 id="crew-h" class="apanel__h">The crew</h2><p>The team on site are particularly friendly, experienced and professional. Dan oversees health and safety, keeps sites tidy and keeps noise down. We stay in close contact throughout the work, keeping you updated and talking through anything that arises.</p></section>
+  <section class="apn" aria-labelledby="crew-h"><h2 id="crew-h" class="apanel__h">The crew</h2><p>The team on site are particularly friendly, experienced and professional. Dan oversees health and safety, keeps sites tidy and keeps noise down. We stay in close contact throughout the work, keeping you updated and talking through anything that arises.</p></section>
  </div>
  <div class="wrap about__in about__cta"><a class="about__btn" href="${href('contact')}">Discuss your garden</a></div>
 </div>`

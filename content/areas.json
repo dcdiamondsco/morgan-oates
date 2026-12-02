@@ -50,7 +50,27 @@
   ],
   "work": "Based in Cheltenham, we work across the Cotswolds, including the Oxfordshire side around Burford, Charlbury and Chipping Norton. Tell us your postcode and what you have in mind, and we will say how we can help.",
   "ctaHead": "Tell us about your garden.",
-  "loc": "in Oxfordshire"
+  "loc": "in Oxfordshire",
+  "panels": [
+   {
+    "h": "Design",
+    "p": "Every plan begins with a meeting at the garden. We draw around the house and the people who use it, then carry the design through to the finished space.",
+    "href": "london-garden-designers",
+    "link": "Garden design"
+   },
+   {
+    "h": "Build",
+    "p": "Hard landscaping and planting by our own crews, to our designs or to a plan you already have.",
+    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+    "link": "Landscaping"
+   },
+   {
+    "h": "Care",
+    "p": "Regular visits, weekly, fortnightly or monthly, to keep an established garden in good order through the year.",
+    "href": "london-landscape-gardening/west-london-garden-maintenance",
+    "link": "Garden maintenance"
+   }
+  ]
  },
  {
   "slug": "swindon",
@@ -103,7 +123,27 @@
   ],
   "work": "Swindon is one of the places Morgan Oates works, alongside the Cotswolds and Oxfordshire. Send us your postcode and a few lines about the garden, and we will take it from there.",
   "ctaHead": "Tell us about your garden.",
-  "loc": "in Swindon"
+  "loc": "in Swindon",
+  "panels": [
+   {
+    "h": "Designing",
+    "p": "Tell us how you live in the garden and we will draw it that way, with staged plans, planting design and someone on site to see it built.",
+    "href": "london-garden-designers",
+    "link": "Garden design"
+   },
+   {
+    "h": "Building",
+    "p": "New terraces, paths and borders or a full re-landscape: the groundwork, the surfaces and the planting, with a tidy site and regular updates.",
+    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+    "link": "Landscaping"
+   },
+   {
+    "h": "Looking after",
+    "p": "When the work is finished, a gardener can keep it looking right on a rota that fits your diary.",
+    "href": "london-landscape-gardening/west-london-garden-maintenance",
+    "link": "Garden maintenance"
+   }
+  ]
  },
  {
   "slug": "wokingham",
@@ -156,7 +196,27 @@
   ],
   "work": "Wokingham is another place Morgan Oates works, alongside the Cotswolds and London. Give us your postcode and a short description of the plot, and we will be in touch.",
   "ctaHead": "Tell us about your garden.",
-  "loc": "in Wokingham"
+  "loc": "in Wokingham",
+  "panels": [
+   {
+    "h": "The plan",
+    "p": "A designer visits, listens and sets out a master plan for the whole plot, so each stage fits the next.",
+    "href": "london-garden-designers",
+    "link": "Garden design"
+   },
+   {
+    "h": "The build",
+    "p": "Our site team looks after construction from the first dig to the final planting, and keeps noise and mess down.",
+    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+    "link": "Landscaping"
+   },
+   {
+    "h": "The aftercare",
+    "p": "Seasonal visits keep lawns, borders and hedges in shape, and we can advise if you would rather do some of the work yourself.",
+    "href": "london-landscape-gardening/west-london-garden-maintenance",
+    "link": "Garden maintenance"
+   }
+  ]
  },
  {
   "slug": "london",
@@ -209,6 +269,26 @@
   ],
   "work": "Our London work covers West London, Primrose Hill and central London. Share your postcode and what you are hoping for, and we will reply with how we could help.",
   "ctaHead": "Tell us about your garden.",
-  "loc": "in London"
+  "loc": "in London",
+  "panels": [
+   {
+    "h": "Drawn",
+    "p": "Small gardens leave no room for waste, so each design is measured, planned and drawn for the space and for how it will be used.",
+    "href": "london-garden-designers",
+    "link": "Garden design"
+   },
+   {
+    "h": "Built",
+    "p": "Access is often tight, so our crews plan deliveries and work carefully, from paving and walls to planting.",
+    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+    "link": "Landscaping"
+   },
+   {
+    "h": "Kept",
+    "p": "Regular maintenance visits keep a finished garden looking as it should, on a schedule agreed with you.",
+    "href": "london-landscape-gardening/west-london-garden-maintenance",
+    "link": "Garden maintenance"
+   }
+  ]
  }
 ]
