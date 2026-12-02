@@ -353,8 +353,7 @@ for (const ar of areas) {
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: ar.metaTitle.split(' | ')[0], url: `${site.canonicalOrigin}/${ar.slug}`, about: { '@type': 'Service', serviceType: 'Garden design and landscaping', provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin }, areaServed: { '@type': ar.ldArea.type, name: ar.ldArea.name } } },
     body: `${stage}
 <div class="abody">
-<div class="wrap agal">${band}</div>
-<section class="wrap apns">${ar.panels.map((q) => `<div class="apn"><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a href="${href(q.href)}">${esc(q.link)}</a></div>`).join('')}</section>
+<section class="wrap acards">${ar.panels.map((q, i) => `<article class="acard"><div class="acard__img">${pic(ar.band[i][0], { alt: ar.band[i][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</div><div class="acard__body"><span class="acard__n">0${i + 1}</span><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a class="acard__a" href="${href(q.href)}">${esc(q.link)} <span aria-hidden="true">&rarr;</span></a></div></article>`).join('')}</section>
 <nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
 </div>
 ${cta(ar.ctaHead)}`

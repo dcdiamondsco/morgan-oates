@@ -1724,3 +1724,17 @@ html body .header--over .nav .nav__sub a:hover,html body .header--over .nav .nav
 .apns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.4rem,3vw,3rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
 .apn{border-top:1px solid var(--rule);padding-top:1.1rem}.apn h2{font-size:clamp(1.4rem,2.2vw,1.9rem);margin:0 0 .6rem}.apn p{margin:0 0 .9rem;line-height:1.6;max-width:36ch}.apn a{font-weight:600}
 @media (max-width:760px){.apns{grid-template-columns:1fr}.apn p{max-width:none}}
+
+/* Area cards */
+.acards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.4vw,2rem);padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+.acard{background:var(--stone);display:flex;flex-direction:column;box-shadow:0 18px 40px -28px rgba(46,33,24,.55)}
+.acard__img img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;filter:sepia(.07) saturate(.97)}
+.acard__body{padding:1.5rem 1.6rem 1.8rem;display:flex;flex-direction:column;flex:1}
+.acard__n{font:600 .78rem/1 var(--sans);letter-spacing:.24em;color:var(--clay);margin-bottom:.9rem}
+.acard h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,2.8vw,2.5rem);line-height:1.05;margin:0 0 .7rem;color:var(--ink)}
+.acard p{margin:0 0 1.4rem;line-height:1.6;color:var(--text)}
+.acard__a{margin-top:auto;align-self:flex-start;font:600 .82rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);text-decoration:none;border:1px solid var(--ink);padding:.85rem 1.1rem;transition:background .2s,color .2s}
+.acard__a:hover,.acard__a:focus-visible{background:var(--ink);color:var(--chalk)}
+@media (max-width:860px){.acards{grid-template-columns:1fr}.acard__img img{aspect-ratio:3/2}}
+html body .acard h2{font-family:"Playfair Display","Cormorant Garamond",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+html body .acard__n{font-family:var(--sans)}
