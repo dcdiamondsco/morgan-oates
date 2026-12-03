@@ -161,7 +161,7 @@ const cta = (head = 'Tell us about your garden.', cls = '') => `
     <div>
       <p class="kicker kicker--light">Enquiries</p>
       <h2 id="close-h" class="close__h">${head}</h2>
-      <p class="close__p">Whether you have a plot to design, a plan to build or a garden to keep, a short note about the place is a good start.</p>
+      <p class="close__p">Whether you have a plot to design, a plan to build or a garden to keep.</p>
     </div>
     <div class="close__side">
       <a class="btn btn--light" href="${href('contact')}">Discuss your garden</a>
