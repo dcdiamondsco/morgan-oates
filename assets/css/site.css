@@ -1786,3 +1786,4 @@ html:has(.gfade) .gfade__slide:first-child .gfade__img{object-position:92% 50%!i
 .aalso{justify-content:center;text-align:center;gap:.6rem 1.2rem}
 .aalso>span{flex:0 0 100%;text-align:center}
 }
+.aalso a,.aalso a[aria-current]{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
