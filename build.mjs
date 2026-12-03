@@ -369,7 +369,7 @@ ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
     ['photos/gallery-01-peak-1300x974', 'A contemporary garden with a raised pool and bronze geese sculpture, a circular driftwood ring and pleached hedging'],
     ['photos/gallery-02-peak-974x1300', 'A paved terrace with a timber lounge seat, stone side tables and an arched patio heater, with a glazed garden room and planting beyond'],
     ['photos/gallery-04-treehouse-courtyard-1032x1280', 'A timber treehouse above a cobbled courtyard with an outdoor kitchen and planting'],
-    ['photos/gallery-06-sauna-water-feature-1127x1396', 'An illuminated timber garden sauna beside a contemporary water feature and planted terrace'],
+    ['photos/gallery-06-kew-1440x1800', 'An illuminated timber garden sauna at dusk beside a copper-lit water feature, with lit stone steps and planting'],
     ['photos/g-green-brown-2-900x600', 'A sheltered garden dining terrace framed by layered green planting and warm timber'],
     ['photos/g-main-green-3-editorial-829x551', 'A formal front garden with clipped hedging, lawn and generous planting'],
     ['photos/g-green-2-900x599', 'A green garden with a striped lawn, mature trees and layered borders'],
