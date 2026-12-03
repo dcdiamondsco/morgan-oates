@@ -1787,3 +1787,10 @@ html:has(.gfade) .gfade__slide:first-child .gfade__img{object-position:92% 50%!i
 .aalso>span{flex:0 0 100%;text-align:center}
 }
 .aalso a,.aalso a[aria-current]{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}
+/* Enquiries: sensible sizes */
+html body .close .close__h,html body .close.close--plain .close__h{font-size:clamp(1.6rem,2.6vw,2.1rem)!important;line-height:1.15;margin-bottom:.5em}
+html body .close .close__p,html body .close.close--plain .close__p{font-size:1rem!important;line-height:1.55;max-width:34em}
+html body .close .close__side a:not(.btn),html body .close.close--plain .close__side a:not(.btn){font-size:1rem!important}
+html body .close .btn{font-size:.9rem!important;padding:.8rem 1.3rem!important}
+html body .close .kicker{font-size:.78rem!important}
+html body .close{padding-top:clamp(2.25rem,4.5vw,3.5rem)!important}
