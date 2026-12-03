@@ -1779,3 +1779,4 @@ html:has(.close--plain) footer.footer--compact img{filter:brightness(.35)}
 @media (min-width:861px){.alead--sm .alead__p{font-size:clamp(.9rem,calc((min(100vw,1240px) - 6rem) / 66),1.25rem)}}
 html:has(.gfade) .gfade__slide:first-child .gfade__img{object-position:92% 50%!important}
 @media (max-width:860px){.acards--img .acard:nth-child(1){order:2}.acards--img .acard:nth-child(2){order:1}}
+@media (max-width:860px){.acards--img .acard:nth-child(3){order:3;display:none}}
