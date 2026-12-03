@@ -65,3 +65,6 @@ Not done, by instruction. When approved: `LAUNCH=1 node build.mjs` after `fetch-
 ## New area-page photography (Dec 2026)
 - Hero and tile photos on the Oxfordshire, Swindon, Wokingham and London pages come from three project folders David supplied (Priory Rd Kew for London, 3 Peak Crescent for Swindon, Barrowgate Rd for Wokingham). Files are `assets/photos/area-*`.
 - Confirm with Dan: Morgan Oates built these gardens and may use the photos (photographer/designer credit and permission), and which projects can be named. Alt text is deliberately generic and names no locations.
+
+## Transformations (before and after) page removed
+- David asked for the Transformations page to be removed from the replacement site. The old site has /before-and-after, so add a redirect (for example to /projects) before launch.

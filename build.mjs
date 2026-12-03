@@ -29,7 +29,7 @@ let CUR = ''; // path of the page being rendered ('' = home)
 
 const rel = (to) => '../'.repeat(CUR.split('/').filter(Boolean).length) + to;
 const areas = read('areas.json');
-const LOCAL_ONLY = new Set(['privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'before-and-after', 'oxfordshire', 'london']);
+const LOCAL_ONLY = new Set(['privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
 const href = (to) => (to && !LOCAL_ONLY.has(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
 const asset = (to) => (LINKS === 'files' ? rel(to) : '/' + to);
 
@@ -58,7 +58,6 @@ const para = (arr) => arr.map((t) => `<p>${esc(t)}</p>`).join('');
 const NAV = () => `
 <nav class="nav" id="site-nav" aria-label="Main">
   <ul class="nav__list">
-    <li><a class="nav__transformations" href="${href('before-and-after')}"${CUR === 'before-and-after' ? ' aria-current="page"' : ''}>Transformations</a></li>
     <li class="nav__has-sub"><a class="nav__areas" href="${href('')}"${areas.some((a) => a.slug === CUR) ? ' aria-current="page"' : ''}>Areas</a><ul class="nav__sub"><li><a href="${href('')}">The Cotswolds</a></li>${areas.map((a) => `<li><a href="${href(a.slug)}">${esc(a.name)}</a></li>`).join('')}</ul></li>
     <li><a class="nav__gallery" href="${href('projects')}"${CUR === 'projects' ? ' aria-current="page"' : ''}>Gallery</a></li>
     <li><a class="nav__team" href="${href('west-london-landscape-gardeners')}"${CUR === 'west-london-landscape-gardeners' ? ' aria-current="page"' : ''}>The Team</a></li>
@@ -127,7 +126,6 @@ ${true ? `<footer class="footer footer--compact"><div class="wrap footer__row"><
       <ul>
         <li><a href="${href('projects')}">Gardens</a></li>
         <li><a href="${href('west-london-landscape-gardeners')}">The Team</a></li>
-        <li><a href="${href('before-and-after')}">Before and after</a></li>
         <li><a href="${href('blog')}">Journal</a></li>
         <li><a href="${href('contact')}">Contact</a></li>
       </ul>
@@ -427,39 +425,6 @@ add('west-london-landscape-gardeners', layout({
  </div>
  <div class="wrap about__in about__cta"><a class="about__btn" href="${href('contact')}">Discuss your garden</a></div>
 </div>`
-}));
-
-// BEFORE AND AFTER
-CUR = 'before-and-after';
-const BA = [
-  { id: 'woodmancote', tb: 'Builders<br class="ba__br"> rubble', ta: 'Limestone courtyard', title: 'Builders rubble to Limestone courtyard', cap: 'A building site becomes a finished stone-paved courtyard.', w: 1200, h: 900,
-    before: 'assets/photos/ba-woodmancote-before-1200x900', after: 'assets/photos/ba-woodmancote-after-1200x900',
-    bAlt: 'Woodmancote before: a bare, rubble-strewn courtyard in front of stone buildings with boarded-up openings',
-    aAlt: 'Woodmancote after: a finished paved courtyard in front of the stone buildings, with glazed doors and planting' },
-  { id: 'london', start: 80, tb: 'Rotting<br class="ba__br"> timber', ta: 'Barrel sauna sanctuary', title: 'Rotting timber to barrel sauna sanctuary', cap: 'A tired, shaded garden becomes a planted deck and seating area.', w: 960, h: 1200,
-    before: 'assets/photos/ba-london-before-960x1200', after: 'assets/photos/ba-london-after-960x1200',
-    bAlt: 'London garden before: dark worn decking, a small shed and a barbecue under a bare, leaf-covered garden',
-    aAlt: 'London garden after: new timber decking and paving, planted borders, garden chairs and a barrel sauna' },
-  { id: 'lawn', tb: 'Muddy puddles', ta: 'Fresh lawn', title: 'Muddy puddles to fresh lawn', cap: '', w: 1200, h: 900,
-    before: 'assets/photos/ba-lawn-before-1200x900', after: 'assets/photos/ba-lawn-after-1200x900',
-    bAlt: 'Before: bare, churned-up muddy ground with puddles',
-    aAlt: 'After: a newly laid striped lawn with a greenhouse and a row of young trees behind' }
-];
-const baImg = (src, w, h, alt, cls) => `<img class="${cls}" src="${asset(src + '.jpg')}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy" decoding="async" draggable="false">`;
-add('before-and-after', layout({
-  title: 'Before and after | Garden transformations | Morgan Oates', path: 'before-and-after', dark: true,
-  desc: 'Drag to compare before and after photographs of garden and landscaping projects by Morgan Oates, from Woodmancote in the Cotswolds to a London garden.',
-  body: `<section class="phead phead--ba"><div class="wrap"><h1 class="vh">Before and after</h1></div></section>
-<div class="wrap ba">${BA.map((p) => `<section class="ba__item" aria-labelledby="ba-${p.id}">
-  <div class="ba__cmp" style="--r:${p.w}/${p.h};--p:${p.start || 90}%">
-    ${baImg(p.before, p.w, p.h, p.bAlt, 'ba__img ba__img--b')}
-    ${baImg(p.after, p.w, p.h, p.aAlt, 'ba__img ba__img--a')}
-    <span class="ba__tag ba__tag--b" aria-hidden="true">Before</span><span class="ba__tag ba__tag--a" aria-hidden="true">After</span>
-    <span class="ba__bar" aria-hidden="true"><span class="ba__knob"></span></span><span class="ba__hint" aria-hidden="true"><span class="ba__hint-t">Drag me</span><svg viewBox="0 0 60 44" width="60" height="44"><path d="M8 3C2 20 14 38 46 37" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M39 31l8 6-9 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-    <input class="ba__range" type="range" min="0" max="100" value="${p.start || 90}" aria-label="Compare before and after: ${esc(p.title)}">
-  </div>
-  <h2 id="ba-${p.id}" class="ba__h"><span class="ba__l">${p.tb.includes("<br") ? p.tb : esc(p.tb)}</span><span class="vh"> to </span><span class="ba__r">${esc(p.ta)}</span></h2>
-</section>`).join('')}</div>${cta()}`
 }));
 
 // JOURNAL
