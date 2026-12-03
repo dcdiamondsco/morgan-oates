@@ -366,7 +366,7 @@ ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
 // GALLERY — full-screen cross-fade slideshow
 {
   const gallery = [
-    ['photos/gallery-01-sculpture-garden-1032x1280', 'A clipped garden with a circular stone sculpture, lawn and flowering alliums'],
+    ['photos/gallery-01-peak-1300x974', 'A contemporary garden with a raised pool and bronze geese sculpture, a circular driftwood ring and pleached hedging'],
     ['photos/gallery-02-terrace-1032x1280', 'A contemporary garden terrace with outdoor seating, planting and a curved floor lamp'],
     ['photos/gallery-04-treehouse-courtyard-1032x1280', 'A timber treehouse above a cobbled courtyard with an outdoor kitchen and planting'],
     ['photos/gallery-06-sauna-water-feature-1127x1396', 'An illuminated timber garden sauna beside a contemporary water feature and planted terrace'],
