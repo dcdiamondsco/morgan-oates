@@ -1813,3 +1813,6 @@ html body .close{padding-top:clamp(2.25rem,4.5vw,3.5rem)!important}
 html body .close .close__cover a{font-weight:600;font-size:.95rem!important;text-decoration:none!important;color:#fbf5e8!important}
 html body .close.close--plain .close__cover a{color:var(--ink)!important}
 .close__cover-t{opacity:.8}
+.close__row{margin-top:clamp(2rem,5vw,3.25rem)}
+.close__row .close__cover{margin:0;flex-direction:column}
+@media (max-width:860px){.close__row{margin-top:2rem}}
