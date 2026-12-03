@@ -370,6 +370,7 @@ ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
     ['photos/gallery-06-kew-1440x1800', 'An illuminated timber garden sauna at dusk beside a copper-lit water feature, with lit stone steps and planting'],
     ['photos/g-green-brown-2-900x600', 'A sheltered garden dining terrace framed by layered green planting and warm timber'],
     ['photos/g-main-green-3-editorial-829x551', 'A formal front garden with clipped hedging, lawn and generous planting'],
+    ['photos/gallery-07-kew-1800x1201', 'A lit garden at dusk with stepped stone paving, a terracotta urn, corten steel planters and layered planting'],
   ];
   const slides = gallery.map(([key, alt], i) => `<figure class="gfade__slide${i === 0 ? ' is-active' : ''}" data-gallery-slide aria-hidden="${i === 0 ? 'false' : 'true'}">${pic(key, { alt, sizes: '100vw', cls: 'gfade__img', eager: i === 0 })}</figure>`).join('');
   const dots = gallery.map(([, alt], i) => `<button class="gfade__dot${i === 0 ? ' is-active' : ''}" type="button" data-gallery-go="${i}" aria-label="Show image ${i + 1}: ${esc(alt)}" aria-current="${i === 0 ? 'true' : 'false'}"></button>`).join('');
