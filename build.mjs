@@ -335,7 +335,7 @@ for (const ar of areas) {
   CUR = ar.slug;
   const words = `
   <div class="wrap stage__in">
-    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">Garden design<br class="kbr"> &amp; landscaping<br class="kbr2"> <span class="kdot" aria-hidden="true">&middot; </span>${esc(ar.loc)}</span><span class="stage__hl">${esc(ar.hl)}<br><em>${esc(ar.em)}</em></span></h1>
+    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">${ar.kicker ? esc(ar.kicker) : `Garden design<br class="kbr"> &amp; landscaping<br class="kbr2"> <span class="kdot" aria-hidden="true">&middot; </span>${esc(ar.loc)}`}</span><span class="stage__hl">${esc(ar.hl)}<br><em>${esc(ar.em)}</em></span></h1>
     <p class="stage__sub">${esc(ar.sub)}</p>
     <p class="stage__cta"><a class="stage__link" href="${href('projects')}">See our work</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
   </div>`;
