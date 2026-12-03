@@ -71,7 +71,21 @@
         "link": "Garden maintenance"
       }
     ],
-    "noText": true
+    "noText": true,
+    "gallery": [
+      [
+        "photos/cotswolds-2-900x600",
+        "Stone steps beside a stone wall, with white lilies in the planting"
+      ],
+      [
+        "photos/cotswolds-3-900x600",
+        "Wide stone steps and a dry-stone retaining wall above a paved terrace"
+      ],
+      [
+        "photos/area-oxon-g3-1535x1024",
+        "An oak-framed garage with arched oak doors and lit lanterns, seen at dusk beside a gravel court and clipped hedging"
+      ]
+    ]
   },
   {
     "slug": "london",
