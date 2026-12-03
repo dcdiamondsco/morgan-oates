@@ -90,14 +90,6 @@
         "A paved townhouse garden with steel planters, seating and a slatted garden room in front of the house"
       ],
       [
-        "photos/area-london-h2-1800x1201",
-        "A walled London garden with a stone and stepping-stone terrace, large planters and seating"
-      ],
-      [
-        "photos/area-london-h3-1800x1201",
-        "A slatted timber garden room above a rendered raised bed with planting and stepping stones"
-      ],
-      [
         "photos/area-london-h4-1800x1201",
         "A garden room and lit stepping stones at dusk among grasses and perennials"
       ]
@@ -143,6 +135,16 @@
         "href": "london-landscape-gardening/west-london-garden-maintenance",
         "link": "Garden maintenance"
       }
+    ],
+    "gallery": [
+      [
+        "photos/area-london-h2-1800x1201",
+        "A walled London garden with a stone and stepping-stone terrace, large planters and seating"
+      ],
+      [
+        "photos/area-london-h3-1800x1201",
+        "A slatted timber garden room above a rendered raised bed with planting and stepping stones"
+      ]
     ]
   }
 ]

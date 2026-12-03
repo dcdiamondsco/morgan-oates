@@ -342,7 +342,7 @@ for (const ar of areas) {
     <p class="stage__cta"><a class="stage__link" href="${href('projects')}">See our work</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
   </div>`;
   const stage = `
-<section class="stage stage--video stage--photo astage" aria-labelledby="hero-h">
+<section class="stage stage--video stage--photo astage${ar.hero.length === 2 ? ' astage--2' : ''}" aria-labelledby="hero-h">
   ${ar.hero.map(([k, alt], i) => { const d = dims(k); return pic(k, { alt, cls: 'stage__slide', eager: i === 0, sizes: '100vw', style: `--i:${i};--b:.74` }).replace(/width="\d+" height="\d+"/, `width="${d.w}" height="${d.h}"`); }).join('\n  ')}
   <div class="stage__veil"></div>${words}
 </section>`;
@@ -354,7 +354,7 @@ for (const ar of areas) {
     body: `${stage}
 <div class="abody">
 ${ar.intro ? `<section class="wrap alead"><p class="alead__p">${esc(ar.intro)}</p></section>` : ''}
-<section class="wrap amos" aria-label="Project photography">${ar.hero.slice(1).map(([k, alt], i) => `<figure class="amos__f amos__f--${i}">${pic(k, { alt, sizes: i === 0 ? '(min-width: 900px) 58vw, 100vw' : '(min-width: 900px) 40vw, 100vw' })}</figure>`).join('')}</section>
+<section class="wrap amos" aria-label="Project photography">${(ar.gallery || ar.hero.slice(1)).map(([k, alt], i) => `<figure class="amos__f amos__f--${i}">${pic(k, { alt, sizes: i === 0 ? '(min-width: 900px) 58vw, 100vw' : '(min-width: 900px) 40vw, 100vw' })}</figure>`).join('')}</section>
 <section class="wrap acards">${ar.panels.map((q, i) => `<article class="acard"><div class="acard__img">${pic(ar.band[i][0], { alt: ar.band[i][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</div><div class="acard__body"><span class="acard__n">0${i + 1}</span><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a class="acard__a" href="${href(q.href)}">${esc(q.link)} <span aria-hidden="true">&rarr;</span></a></div></article>`).join('')}</section>
 <nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
 </div>
