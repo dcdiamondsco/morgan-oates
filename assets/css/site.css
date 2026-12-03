@@ -1794,3 +1794,11 @@ html body .close .close__side a:not(.btn),html body .close.close--plain .close__
 html body .close .btn{font-size:.9rem!important;padding:.8rem 1.3rem!important}
 html body .close .kicker{font-size:.78rem!important}
 html body .close{padding-top:clamp(2.25rem,4.5vw,3.5rem)!important}
+/* We cover: three stacked lines */
+.aalso{display:block!important;text-align:left}
+.aalso__t,.aalso__l{display:block}
+.aalso__t{color:var(--muted)}
+.aalso__l{margin:.45rem 0;font-size:1.05rem}
+.aalso__c{font-style:normal;color:var(--ink);margin-right:.1em}
+.aalso__l a{margin:0 .05em}
+@media (max-width:860px){.aalso{text-align:center!important}}

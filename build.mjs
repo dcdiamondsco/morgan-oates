@@ -345,7 +345,7 @@ for (const ar of areas) {
   <div class="stage__veil"></div>${words}
 </section>`;
   const band = ar.band.map(([k, alt]) => pic(k, { alt, sizes: '(min-width: 900px) 30vw, 100vw' })).join('');
-  const covers = [['', 'The Cotswolds'], ...areas.map((o) => [o.slug, o.name])].map(([sl, nm]) => `<a href="${href(sl)}"${sl === ar.slug ? ' aria-current="page"' : ''}>${esc(nm)}</a>`).join('');
+  const covers = [['', 'The Cotswolds'], ...areas.map((o) => [o.slug, o.name])].map(([sl, nm]) => `<a href="${href(sl)}"${sl === ar.slug ? ' aria-current="page"' : ''}>${esc(nm)}</a>`).join('<i class="aalso__c">,</i> ');
   const leadHtml = `${ar.intro ? `<section class="wrap alead alead--sm"><p class="alead__p">${esc(ar.intro)}</p></section>` : ''}`;
   const mosHtml = `<section class="wrap amos${ar.solo ? ' amos--solo' : ''}" aria-label="Project photography">${(ar.gallery || ar.hero.slice(1)).map(([k, alt, pos], i) => `<figure class="amos__f amos__f--${i}">${pic(k, { alt, style: pos ? `object-position:${pos}` : undefined, sizes: i === 0 ? '(min-width: 900px) 58vw, 100vw' : '(min-width: 900px) 40vw, 100vw' })}</figure>`).join('')}</section>`;
   const cardsHtml = `<section class="wrap acards${(ar.imagesOnly || ar.noText) ? ' acards--img' : ''}">${ar.panels.map((q, i) => `<article class="acard"><div class="acard__img">${pic(ar.band[i][0], { alt: ar.band[i][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</div>${(ar.imagesOnly || ar.noText) ? '' : `<div class="acard__body"><span class="acard__n">0${i + 1}</span><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a class="acard__a" href="${href(q.href)}">${esc(q.link)} <span aria-hidden="true">&rarr;</span></a></div>`}</article>`).join('')}</section>`;
@@ -355,7 +355,7 @@ for (const ar of areas) {
     body: `${stage}
 <div class="abody">
 ${ar.imagesOnly ? cardsHtml + mosHtml : mosHtml + leadHtml + cardsHtml}
-<nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
+<nav class="wrap aalso" aria-label="Areas we cover"><span class="aalso__t">We cover</span><span class="aalso__l">${covers}</span><span class="aalso__t">and everywhere in-between</span></nav>
 </div>
 ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
   }));
