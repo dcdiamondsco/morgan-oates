@@ -1764,6 +1764,14 @@ html body .acard__n{font-family:var(--sans)}
 .acards--img .acard__img img{aspect-ratio:4/5}
 .acards--img{padding-bottom:clamp(1rem,2vw,2rem)}
 @media (min-width:861px){.abody>.acards--img:first-child,.abody>.acards--img{padding-top:clamp(2.5rem,6vw,5rem)}}
-html body .close.close--plain{background:#2e2118!important}
 .alead--sm{padding-top:clamp(2rem,4vw,3.5rem);padding-bottom:clamp(1.5rem,3vw,2.5rem)}
 .alead--sm .alead__p{font-size:clamp(1.1rem,1.7vw,1.45rem);line-height:1.45;max-width:38em}
+/* London enquiries: cream, tidier */
+html body .close.close--plain{background:var(--chalk)!important;color:var(--ink)!important;border-top:1px solid var(--rule);padding-top:clamp(2.5rem,5vw,4rem)!important}
+html body .close.close--plain .close__h{color:var(--ink)!important;font-size:clamp(2rem,3.6vw,3rem)!important;line-height:1.1;margin-bottom:.6em}
+html body .close.close--plain .close__p{color:var(--text)!important;font-size:1.05rem;max-width:34em}
+html body .close.close--plain .kicker{color:var(--clay)!important}
+html body .close.close--plain .close__side a:not(.btn){color:var(--ink)!important;font-size:1.15rem}
+html body .close.close--plain .btn--light{background:var(--ink)!important;color:var(--chalk)!important;border-color:var(--ink)!important}
+html:has(.close--plain) footer.footer--compact,html:has(.close--plain) footer.footer--compact a,html:has(.close--plain) footer.footer--compact p{color:var(--muted)!important;text-shadow:none!important}
+html:has(.close--plain) footer.footer--compact img{filter:brightness(.35)}
