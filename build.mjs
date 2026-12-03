@@ -355,7 +355,6 @@ for (const ar of areas) {
     body: `${stage}
 <div class="abody">
 ${ar.imagesOnly ? cardsHtml + mosHtml : mosHtml + leadHtml + cardsHtml}
-<nav class="wrap aalso" aria-label="Areas we cover"><span class="aalso__t">We cover</span><span class="aalso__l">${covers}</span><span class="aalso__t">and everywhere in-between</span></nav>
 </div>
 ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
   }));
