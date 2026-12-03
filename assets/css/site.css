@@ -1816,3 +1816,5 @@ html body .close.close--plain .close__cover a{color:var(--ink)!important}
 .close__row{margin-top:clamp(2rem,5vw,3.25rem)}
 .close__row .close__cover{margin:0;flex-direction:column}
 @media (max-width:860px){.close__row{margin-top:2rem}}
+@media (max-width:899px){html:not(:has(.astage)):has(.stage__hl) body .header .menu-btn{display:inline-flex!important}}
+@media (max-width:899px){html:not(:has(.astage)):has(.stage__hl) body .header .nav.is-open{background:#2a1c10!important;box-shadow:0 12px 30px rgba(0,0,0,.4);border:0;z-index:50}}
