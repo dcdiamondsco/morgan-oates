@@ -1749,3 +1749,4 @@ html body .acard__n{font-family:var(--sans)}
 .amos__f--1{grid-column:8/13;grid-row:1}
 .amos__f--2{grid-column:8/13;grid-row:2}
 @media (max-width:860px){.amos{grid-template-columns:1fr}.amos__f--0,.amos__f--1,.amos__f--2{grid-column:1;grid-row:auto;min-height:0;aspect-ratio:3/2}}
+.abody>.amos:first-child{padding-top:clamp(2.5rem,6vw,5rem)}
