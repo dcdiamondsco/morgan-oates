@@ -1775,3 +1775,4 @@ html body .close.close--plain .close__side a:not(.btn){color:var(--ink)!importan
 html body .close.close--plain .btn--light{background:var(--ink)!important;color:var(--chalk)!important;border-color:var(--ink)!important}
 html:has(.close--plain) footer.footer--compact,html:has(.close--plain) footer.footer--compact a,html:has(.close--plain) footer.footer--compact p{color:var(--muted)!important;text-shadow:none!important}
 html:has(.close--plain) footer.footer--compact img{filter:brightness(.35)}
+.alead--sm .alead__p{max-width:none}
