@@ -1754,3 +1754,8 @@ html body .acard__n{font-family:var(--sans)}
 @keyframes aslide2{0%{opacity:0;transform:scale(1)}6%{opacity:1}50%{opacity:1}56%{opacity:0;transform:scale(1.06)}100%{opacity:0;transform:scale(1.06)}}
 .astage.astage--2 .stage__slide{animation:aslide2 14s linear infinite!important;animation-delay:calc(var(--i) * 7s - 1.7s)!important}
 @media (prefers-reduced-motion:reduce){.astage.astage--2 .stage__slide{animation:none!important;opacity:0}.astage.astage--2 .stage__slide:first-of-type{opacity:1}}
+@media (min-width:861px){
+.amos--solo{grid-template-columns:1fr}
+.amos--solo .amos__f--1{display:none}
+.amos--solo .amos__f--0{grid-column:1;grid-row:1;min-height:0;aspect-ratio:16/8}
+}

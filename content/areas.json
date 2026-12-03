@@ -140,12 +140,13 @@
       [
         "photos/area-london-g1-1349x1800",
         "Looking from an open-plan room through sliding glass doors to a lawn, planting and a timber garden room beyond",
-        "50% 22%"
+        "50% 38%"
       ],
       [
         "photos/area-london-g2-1349x1800",
         "A timber garden room with a large window and a concrete bench, set among planting beside a brick wall"
       ]
-    ]
+    ],
+    "solo": true
   }
 ]
