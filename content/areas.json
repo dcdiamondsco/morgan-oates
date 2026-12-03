@@ -100,8 +100,8 @@
         "An outdoor kitchen with a ceramic grill against a timber fence, with copper planters and grasses"
       ],
       [
-        "photos/area-london-c2-1349x1800",
-        "A circular timber hot tub set in a gravel garden with hydrangeas and stepping stones, with the house beyond"
+        "photos/area-london-g2-1349x1800",
+        "A timber garden room with a large window and a concrete bench, set among planting beside a brick wall"
       ],
       [
         "photos/area-london-b3-1800x1201",
@@ -147,6 +147,7 @@
         "A timber garden room with a large window and a concrete bench, set among planting beside a brick wall"
       ]
     ],
-    "solo": true
+    "solo": true,
+    "imagesOnly": true
   }
 ]
