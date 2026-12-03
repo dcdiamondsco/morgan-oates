@@ -58,7 +58,7 @@ const para = (arr) => arr.map((t) => `<p>${esc(t)}</p>`).join('');
 const NAV = () => `
 <nav class="nav" id="site-nav" aria-label="Main">
   <ul class="nav__list">
-    <li class="nav__has-sub"><a class="nav__areas" href="${href('')}"${areas.some((a) => a.slug === CUR) ? ' aria-current="page"' : ''}>Areas</a><ul class="nav__sub"><li><a href="${href('')}">The Cotswolds</a></li>${areas.map((a) => `<li><a href="${href(a.slug)}">${esc(a.name)}</a></li>`).join('')}</ul></li>
+    <li class="nav__has-sub"><a class="nav__areas" href="${href('')}"${areas.some((a) => a.slug === CUR) ? ' aria-current="page"' : ''}>Locations</a><ul class="nav__sub"><li><a href="${href('')}">The Cotswolds</a></li>${areas.map((a) => `<li><a href="${href(a.slug)}">${esc(a.name)}</a></li>`).join('')}</ul></li>
     <li><a class="nav__gallery" href="${href('projects')}"${CUR === 'projects' ? ' aria-current="page"' : ''}>Gallery</a></li>
     <li><a class="nav__team" href="${href('west-london-landscape-gardeners')}"${CUR === 'west-london-landscape-gardeners' ? ' aria-current="page"' : ''}>The Team</a></li>
     <li><a class="nav__contact" href="${href('contact')}"${CUR === 'contact' ? ' aria-current="page"' : ''}>Contact</a></li>
@@ -131,7 +131,7 @@ ${true ? `<footer class="footer footer--compact"><div class="wrap footer__row"><
       </ul>
     </div>
     <div>
-      <h2 class="footer__h">Areas</h2>
+      <h2 class="footer__h">Locations</h2>
       <ul>${areas.map((a) => `<li><a href="${href(a.slug)}">${esc(a.name)}</a></li>`).join('')}</ul>
     </div>
     <div>

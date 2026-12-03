@@ -1805,3 +1805,5 @@ html body .close{padding-top:clamp(2.25rem,4.5vw,3.5rem)!important}
 .aalso__l a,.aalso__l a[aria-current]{text-decoration:none!important;margin:0 .7rem}
 .aalso__l{display:flex!important;flex-wrap:wrap;justify-content:flex-start;gap:.3rem 0;margin-left:-.7rem}
 @media (max-width:860px){.aalso__l{justify-content:center;margin-left:0}}
+/* Locations menu caret */
+@media (min-width:900px){.nav__has-sub>.nav__areas::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.5em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.15em) rotate(45deg)}}
