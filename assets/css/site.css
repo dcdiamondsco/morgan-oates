@@ -1807,3 +1807,9 @@ html body .close{padding-top:clamp(2.25rem,4.5vw,3.5rem)!important}
 @media (max-width:860px){.aalso__l{justify-content:center;margin-left:0}}
 /* Locations menu caret */
 @media (min-width:900px){.nav__has-sub>.nav__areas::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.5em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.15em) rotate(45deg)}}
+/* Enquiries: areas line */
+.close__side .close__cover{display:flex;flex-direction:column;gap:.35rem;margin:1.4rem 0 0;font-size:.95rem}
+.close__cover-l{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}
+html body .close .close__cover a{font-weight:600;font-size:.95rem!important;text-decoration:none!important;color:#fbf5e8!important}
+html body .close.close--plain .close__cover a{color:var(--ink)!important}
+.close__cover-t{opacity:.8}

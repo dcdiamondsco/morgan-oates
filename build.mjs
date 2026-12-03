@@ -166,6 +166,7 @@ const cta = (head = 'Tell us about your garden.', cls = '') => `
     <div class="close__side">
       <a class="btn btn--light" href="${href('contact')}">Discuss your garden</a>
       <p><a href="${mail}">${site.email}</a><br><a href="${tel}">${site.phoneDisplay}</a></p>
+      <p class="close__cover"><span class="close__cover-l"><a href="${href('')}">The Cotswolds</a> <a href="${href('oxfordshire')}">Oxfordshire</a> <a href="${href('london')}">London</a></span><span class="close__cover-t">and everywhere in-between</span></p>
     </div>
   </div>
 </section>`;
