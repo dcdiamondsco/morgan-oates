@@ -157,8 +157,8 @@ ${true ? `<footer class="footer footer--compact"><div class="wrap footer__row"><
 
 const crumbs = (items) => `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items.map(([l, t], i) => `<li>${t != null ? `<a href="${href(t)}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}</li>`).join('')}</ol></nav>`;
 
-const cta = (head = 'Tell us about your garden.') => `
-<section class="close" aria-labelledby="close-h">
+const cta = (head = 'Tell us about your garden.', cls = '') => `
+<section class="close${cls}" aria-labelledby="close-h">
   <div class="wrap close__in">
     <div>
       <p class="kicker kicker--light">Enquiries</p>
@@ -359,7 +359,7 @@ ${ar.intro ? `<section class="wrap alead"><p class="alead__p">${esc(ar.intro)}</
 ${ar.imagesOnly ? cardsHtml + mosHtml : mosHtml + cardsHtml}
 <nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
 </div>
-${cta(ar.ctaHead)}`
+${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
   }));
 }
 
