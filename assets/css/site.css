@@ -1765,3 +1765,5 @@ html body .acard__n{font-family:var(--sans)}
 .acards--img{padding-bottom:clamp(1rem,2vw,2rem)}
 @media (min-width:861px){.abody>.acards--img:first-child,.abody>.acards--img{padding-top:clamp(2.5rem,6vw,5rem)}}
 html body .close.close--plain{background:#2e2118!important}
+.alead--sm{padding-top:clamp(2rem,4vw,3.5rem);padding-bottom:clamp(1.5rem,3vw,2.5rem)}
+.alead--sm .alead__p{font-size:clamp(1.1rem,1.7vw,1.45rem);line-height:1.45;max-width:38em}

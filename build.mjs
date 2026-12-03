@@ -348,6 +348,7 @@ for (const ar of areas) {
 </section>`;
   const band = ar.band.map(([k, alt]) => pic(k, { alt, sizes: '(min-width: 900px) 30vw, 100vw' })).join('');
   const covers = [['', 'The Cotswolds'], ...areas.map((o) => [o.slug, o.name])].map(([sl, nm]) => sl === ar.slug ? `<strong>${esc(nm)}</strong>` : `<a href="${href(sl)}">${esc(nm)}</a>`).join('');
+  const leadHtml = `${ar.intro ? `<section class="wrap alead alead--sm"><p class="alead__p">${esc(ar.intro)}</p></section>` : ''}`;
   const mosHtml = `<section class="wrap amos${ar.solo ? ' amos--solo' : ''}" aria-label="Project photography">${(ar.gallery || ar.hero.slice(1)).map(([k, alt, pos], i) => `<figure class="amos__f amos__f--${i}">${pic(k, { alt, style: pos ? `object-position:${pos}` : undefined, sizes: i === 0 ? '(min-width: 900px) 58vw, 100vw' : '(min-width: 900px) 40vw, 100vw' })}</figure>`).join('')}</section>`;
   const cardsHtml = `<section class="wrap acards${ar.imagesOnly ? ' acards--img' : ''}">${ar.panels.map((q, i) => `<article class="acard"><div class="acard__img">${pic(ar.band[i][0], { alt: ar.band[i][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</div>${ar.imagesOnly ? '' : `<div class="acard__body"><span class="acard__n">0${i + 1}</span><h2>${esc(q.h)}</h2><p>${esc(q.p)}</p><a class="acard__a" href="${href(q.href)}">${esc(q.link)} <span aria-hidden="true">&rarr;</span></a></div>`}</article>`).join('')}</section>`;
   add(ar.slug, layout({
@@ -355,8 +356,7 @@ for (const ar of areas) {
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: ar.metaTitle.split(' | ')[0], url: `${site.canonicalOrigin}/${ar.slug}`, about: { '@type': 'Service', serviceType: 'Garden design and landscaping', provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin }, areaServed: { '@type': ar.ldArea.type, name: ar.ldArea.name } } },
     body: `${stage}
 <div class="abody">
-${ar.intro ? `<section class="wrap alead"><p class="alead__p">${esc(ar.intro)}</p></section>` : ''}
-${ar.imagesOnly ? cardsHtml + mosHtml : mosHtml + cardsHtml}
+${ar.imagesOnly ? cardsHtml + mosHtml : mosHtml + leadHtml + cardsHtml}
 <nav class="wrap aalso" aria-label="Areas we cover"><span>We cover</span>${covers}</nav>
 </div>
 ${cta(ar.ctaHead, ar.imagesOnly ? ' close--plain' : '')}`
