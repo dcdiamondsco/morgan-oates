@@ -29,7 +29,7 @@ let CUR = ''; // path of the page being rendered ('' = home)
 
 const rel = (to) => '../'.repeat(CUR.split('/').filter(Boolean).length) + to;
 const areas = read('areas.json');
-const LOCAL_ONLY = new Set(['privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'before-and-after', 'oxfordshire', 'swindon', 'wokingham', 'london']);
+const LOCAL_ONLY = new Set(['privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'before-and-after', 'oxfordshire', 'london']);
 const href = (to) => (to && !LOCAL_ONLY.has(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
 const asset = (to) => (LINKS === 'files' ? rel(to) : '/' + to);
 

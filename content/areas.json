@@ -1,294 +1,148 @@
 [
- {
-  "slug": "oxfordshire",
-  "name": "Oxfordshire",
-  "hl": "Oxfordshire gardens,",
-  "em": "built to belong.",
-  "metaTitle": "Garden designers and landscapers in Oxfordshire | Morgan Oates",
-  "metaDescription": "Garden design, landscaping and maintenance in Oxfordshire, from a Cheltenham studio working across the Cotswolds.",
-  "sub": "A family team from Cheltenham. We design, build and maintain gardens with walls, terraces and planting that sit comfortably beside the house and the land around it.",
-  "ldArea": {
-   "type": "AdministrativeArea",
-   "name": "Oxfordshire"
+  {
+    "slug": "oxfordshire",
+    "name": "Oxfordshire",
+    "hl": "Oxfordshire gardens,",
+    "em": "built to belong.",
+    "metaTitle": "Garden designers and landscapers in Oxfordshire | Morgan Oates",
+    "metaDescription": "Garden design, landscaping and maintenance in Oxfordshire, from a Cheltenham studio working across the Cotswolds.",
+    "sub": "A family team from Cheltenham. We design, build and maintain gardens with walls, terraces and planting that sit comfortably beside the house and the land around it.",
+    "ldArea": {
+      "type": "AdministrativeArea",
+      "name": "Oxfordshire"
+    },
+    "hero": [
+      [
+        "photos/cotswolds-1-900x600",
+        "A honey-coloured stone cottage with a paved path running between planted borders"
+      ],
+      [
+        "photos/cotswolds-2-900x600",
+        "Stone steps beside a stone wall, with white lilies in the planting"
+      ],
+      [
+        "photos/cotswolds-3-900x600",
+        "Wide stone steps and a dry-stone retaining wall above a paved terrace"
+      ],
+      [
+        "photos/ba-woodmancote-after-1200x900",
+        "A stone house with a paved courtyard, clipped box and pink flowering borders"
+      ]
+    ],
+    "band": [
+      [
+        "photos/gallery-03-lavender-border-1206x1280",
+        "A lawn edged with lavender and roses beside an old garden wall"
+      ],
+      [
+        "photos/g-green-brown-3-900x604",
+        "A gravel garden with a bird bath, agapanthus and a timber pergola"
+      ],
+      [
+        "photos/g-main-green-900x551",
+        "Soft, naturalistic planting with grasses and a stone bird bath"
+      ]
+    ],
+    "intro": "The Cotswolds run on into Oxfordshire, and so does our work. From the limestone villages around Burford and Chipping Norton to the river valleys further south and east, every garden starts with the house, the stone and the view.",
+    "h2a": "Reading the place",
+    "pa": [
+      "The county changes as you cross it, from Cotswold limestone in the north and west to clay and chalk further south and east, so we look at your own plot before deciding what to build and plant. If your house is listed or in a conservation area, we check what that means for walls and buildings before the design is fixed."
+    ],
+    "work": "Based in Cheltenham, we work across the Cotswolds, including the Oxfordshire side around Burford, Charlbury and Chipping Norton. Tell us your postcode and what you have in mind, and we will say how we can help.",
+    "ctaHead": "Tell us about your garden.",
+    "loc": "in Oxfordshire",
+    "panels": [
+      {
+        "h": "Design",
+        "p": "Every plan begins with a meeting at the garden. We draw around the house and the people who use it, then carry the design through to the finished space.",
+        "href": "london-garden-designers",
+        "link": "Garden design"
+      },
+      {
+        "h": "Build",
+        "p": "Hard landscaping and planting by our own crews, to our designs or to a plan you already have.",
+        "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+        "link": "Landscaping"
+      },
+      {
+        "h": "Care",
+        "p": "Regular visits, weekly, fortnightly or monthly, to keep an established garden in good order through the year.",
+        "href": "london-landscape-gardening/west-london-garden-maintenance",
+        "link": "Garden maintenance"
+      }
+    ]
   },
-  "hero": [
-   [
-    "photos/cotswolds-1-900x600",
-    "A honey-coloured stone cottage with a paved path running between planted borders"
-   ],
-   [
-    "photos/cotswolds-2-900x600",
-    "Stone steps beside a stone wall, with white lilies in the planting"
-   ],
-   [
-    "photos/cotswolds-3-900x600",
-    "Wide stone steps and a dry-stone retaining wall above a paved terrace"
-   ],
-   [
-    "photos/ba-woodmancote-after-1200x900",
-    "A stone house with a paved courtyard, clipped box and pink flowering borders"
-   ]
-  ],
-  "band": [
-   [
-    "photos/gallery-03-lavender-border-1206x1280",
-    "A lawn edged with lavender and roses beside an old garden wall"
-   ],
-   [
-    "photos/g-green-brown-3-900x604",
-    "A gravel garden with a bird bath, agapanthus and a timber pergola"
-   ],
-   [
-    "photos/g-main-green-900x551",
-    "Soft, naturalistic planting with grasses and a stone bird bath"
-   ]
-  ],
-  "intro": "The Cotswolds run on into Oxfordshire, and so does our work. From the limestone villages around Burford and Chipping Norton to the river valleys further south and east, every garden starts with the house, the stone and the view.",
-  "h2a": "Reading the place",
-  "pa": [
-   "The county changes as you cross it, from Cotswold limestone in the north and west to clay and chalk further south and east, so we look at your own plot before deciding what to build and plant. If your house is listed or in a conservation area, we check what that means for walls and buildings before the design is fixed."
-  ],
-  "work": "Based in Cheltenham, we work across the Cotswolds, including the Oxfordshire side around Burford, Charlbury and Chipping Norton. Tell us your postcode and what you have in mind, and we will say how we can help.",
-  "ctaHead": "Tell us about your garden.",
-  "loc": "in Oxfordshire",
-  "panels": [
-   {
-    "h": "Design",
-    "p": "Every plan begins with a meeting at the garden. We draw around the house and the people who use it, then carry the design through to the finished space.",
-    "href": "london-garden-designers",
-    "link": "Garden design"
-   },
-   {
-    "h": "Build",
-    "p": "Hard landscaping and planting by our own crews, to our designs or to a plan you already have.",
-    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
-    "link": "Landscaping"
-   },
-   {
-    "h": "Care",
-    "p": "Regular visits, weekly, fortnightly or monthly, to keep an established garden in good order through the year.",
-    "href": "london-landscape-gardening/west-london-garden-maintenance",
-    "link": "Garden maintenance"
-   }
-  ]
- },
- {
-  "slug": "swindon",
-  "name": "Swindon",
-  "hl": "Swindon gardens,",
-  "em": "designed with care.",
-  "metaTitle": "Garden designers and landscapers in Swindon | Morgan Oates",
-  "metaDescription": "Garden design, landscaping and maintenance in Swindon, from the Morgan Oates family team.",
-  "sub": "A family team from Cheltenham. We design, build and maintain gardens, shaping family lawns, terraces and borders to suit the way you live.",
-  "ldArea": {
-   "type": "City",
-   "name": "Swindon"
-  },
-  "hero": [
-   [
-    "photos/area-swindon-h1-1800x1349",
-    "A large paved terrace with seating, planting and a sculpture beyond"
-   ],
-   [
-    "photos/area-swindon-h2-1800x1201",
-    "A long lawn edged with steel borders, clipped hedging and a ring sculpture"
-   ],
-   [
-    "photos/area-swindon-h3-1800x1201",
-    "A dining terrace in front of a brick house with a clipped hedge and fence behind"
-   ],
-   [
-    "photos/area-swindon-h4-1800x1201",
-    "A ring sculpture on a stone plinth lit at dusk against a hedge"
-   ]
-  ],
-  "band": [
-   [
-    "photos/area-swindon-b1-1800x1202",
-    "A pale stone path between hydrangeas and layered planting under pleached trees"
-   ],
-   [
-    "photos/area-swindon-b2-1800x1349",
-    "A bronze stag on a stone plinth beneath pleached trees"
-   ],
-   [
-    "photos/area-swindon-b3-1800x1201",
-    "A garden terrace with timber seating and large planted pots"
-   ]
-  ],
-  "intro": "Swindon brings together the old town, the railway village and open countryside, and its gardens are just as varied. We design and build gardens that suit the house and the street, from compact town plots to larger family gardens.",
-  "h2a": "Reading the place",
-  "pa": [
-   "Much of Swindon sits on clay, so drainage and planting are planned around how your own plot behaves through the seasons. Some parts of the town are conservation areas, which we look into before anything is drawn."
-  ],
-  "work": "Swindon is one of the places Morgan Oates works, alongside the Cotswolds and Oxfordshire. Send us your postcode and a few lines about the garden, and we will take it from there.",
-  "ctaHead": "Tell us about your garden.",
-  "loc": "in Swindon",
-  "panels": [
-   {
-    "h": "Designing",
-    "p": "Tell us how you live in the garden and we will draw it that way, with staged plans, planting design and someone on site to see it built.",
-    "href": "london-garden-designers",
-    "link": "Garden design"
-   },
-   {
-    "h": "Building",
-    "p": "New terraces, paths and borders or a full re-landscape: the groundwork, the surfaces and the planting, with a tidy site and regular updates.",
-    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
-    "link": "Landscaping"
-   },
-   {
-    "h": "Looking after",
-    "p": "When the work is finished, a gardener can keep it looking right on a rota that fits your diary.",
-    "href": "london-landscape-gardening/west-london-garden-maintenance",
-    "link": "Garden maintenance"
-   }
-  ]
- },
- {
-  "slug": "wokingham",
-  "name": "Wokingham",
-  "hl": "Wokingham gardens,",
-  "em": "made to be lived in.",
-  "metaTitle": "Garden designers and landscapers in Wokingham | Morgan Oates",
-  "metaDescription": "Garden design, landscaping and maintenance in Wokingham, from the Morgan Oates family team.",
-  "sub": "A family team from Cheltenham. We design, build and maintain gardens, giving mature plots fresh structure, planting and places to sit.",
-  "ldArea": {
-   "type": "AdministrativeArea",
-   "name": "Wokingham"
-  },
-  "hero": [
-   [
-    "photos/area-wokingham-h1-1800x1349",
-    "A round timber hot tub set into a planted garden with stepping-stone paths"
-   ],
-   [
-    "photos/area-wokingham-h2-1800x1201",
-    "A planted garden seen from the house, with a round hot tub and lawn"
-   ],
-   [
-    "photos/area-wokingham-h3-1800x1349",
-    "A paved seating area against a brick wall hung with climbers and white hydrangeas"
-   ],
-   [
-    "photos/area-wokingham-h4-1800x1349",
-    "A cedar-clad garden room beside a lawn, stepping stones and soft planting"
-   ]
-  ],
-  "band": [
-   [
-    "photos/area-wokingham-b1-1800x1349",
-    "A circular timber hot tub surrounded by planting and stepping stones"
-   ],
-   [
-    "photos/area-wokingham-b2-1800x1201",
-    "A cedar garden room lit at dusk beneath a pine tree"
-   ],
-   [
-    "photos/area-wokingham-b3-1800x1349",
-    "A lawn and borders leading to a timber garden building"
-   ]
-  ],
-  "intro": "Wokingham's gardens are lived in: family lawns, mature trees and borders that have to work all year. We design and build them around how you use the space, and look after them once they are finished.",
-  "h2a": "Reading the place",
-  "pa": [
-   "The ground here runs from clay to sandy, acidic soil, so planting is chosen to suit what you actually have. We also check early for protected trees, so a design never depends on work that will not be allowed."
-  ],
-  "work": "Wokingham is another place Morgan Oates works, alongside the Cotswolds and London. Give us your postcode and a short description of the plot, and we will be in touch.",
-  "ctaHead": "Tell us about your garden.",
-  "loc": "in Wokingham",
-  "panels": [
-   {
-    "h": "The plan",
-    "p": "A designer visits, listens and sets out a master plan for the whole plot, so each stage fits the next.",
-    "href": "london-garden-designers",
-    "link": "Garden design"
-   },
-   {
-    "h": "The build",
-    "p": "Our site team looks after construction from the first dig to the final planting, and keeps noise and mess down.",
-    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
-    "link": "Landscaping"
-   },
-   {
-    "h": "The aftercare",
-    "p": "Seasonal visits keep lawns, borders and hedges in shape, and we can advise if you would rather do some of the work yourself.",
-    "href": "london-landscape-gardening/west-london-garden-maintenance",
-    "link": "Garden maintenance"
-   }
-  ]
- },
- {
-  "slug": "london",
-  "name": "London",
-  "hl": "London gardens,",
-  "em": "small spaces, well made.",
-  "metaTitle": "Garden designers and landscapers in London | Morgan Oates",
-  "metaDescription": "Garden design, landscaping and maintenance for London townhouse, courtyard and walled gardens, from Morgan Oates.",
-  "sub": "A family team from Cheltenham. We design, build and maintain gardens, turning townhouse yards, courtyards and walled gardens into private, well-made outdoor rooms.",
-  "ldArea": {
-   "type": "City",
-   "name": "London"
-  },
-  "hero": [
-   [
-    "photos/area-london-h1-1800x1201",
-    "A paved townhouse garden with steel planters, seating and a slatted garden room in front of the house"
-   ],
-   [
-    "photos/area-london-h2-1800x1201",
-    "A walled London garden with a stone and stepping-stone terrace, large planters and seating"
-   ],
-   [
-    "photos/area-london-h3-1800x1201",
-    "A slatted timber garden room above a rendered raised bed with planting and stepping stones"
-   ],
-   [
-    "photos/area-london-h4-1800x1201",
-    "A garden room and lit stepping stones at dusk among grasses and perennials"
-   ]
-  ],
-  "band": [
-   [
-    "photos/area-london-b1-1800x1201",
-    "An outdoor kitchen with a ceramic grill against a timber fence, with copper planters and grasses"
-   ],
-   [
-    "photos/area-london-b2-1800x1201",
-    "Rattan seating on a pale stone terrace with planting around it"
-   ],
-   [
-    "photos/area-london-b3-1800x1201",
-    "Illuminated stone stepping slabs between a copper-edged water feature and a steel planter at dusk"
-   ]
-  ],
-  "intro": "London gardens are small, walled and often hard to reach, which makes every decision count. Our London work includes a Japanese-style garden with a pond and gazebo, a planted basement entrance in central London and a walled garden in the west of the city.",
-  "h2a": "Small spaces",
-  "pa": [
-   "Most London gardens are shaded, walled and overlooked, so light, access and privacy come first. Many streets sit within conservation areas, and that is checked before a design is settled."
-  ],
-  "work": "Our London work covers West London, Primrose Hill and central London. Share your postcode and what you are hoping for, and we will reply with how we could help.",
-  "ctaHead": "Tell us about your garden.",
-  "loc": "in London",
-  "panels": [
-   {
-    "h": "Drawn",
-    "p": "Small gardens leave no room for waste, so each design is measured, planned and drawn for the space and for how it will be used.",
-    "href": "london-garden-designers",
-    "link": "Garden design"
-   },
-   {
-    "h": "Built",
-    "p": "Access is often tight, so our crews plan deliveries and work carefully, from paving and walls to planting.",
-    "href": "london-landscape-gardening/west-london-landscape-gardening-services",
-    "link": "Landscaping"
-   },
-   {
-    "h": "Kept",
-    "p": "Regular maintenance visits keep a finished garden looking as it should, on a schedule agreed with you.",
-    "href": "london-landscape-gardening/west-london-garden-maintenance",
-    "link": "Garden maintenance"
-   }
-  ]
- }
+  {
+    "slug": "london",
+    "name": "London",
+    "hl": "London gardens,",
+    "em": "small spaces, well made.",
+    "metaTitle": "Garden designers and landscapers in London | Morgan Oates",
+    "metaDescription": "Garden design, landscaping and maintenance for London townhouse, courtyard and walled gardens, from Morgan Oates.",
+    "sub": "A family team from Cheltenham. We design, build and maintain gardens, turning townhouse yards, courtyards and walled gardens into private, well-made outdoor rooms.",
+    "ldArea": {
+      "type": "City",
+      "name": "London"
+    },
+    "hero": [
+      [
+        "photos/area-london-h1-1800x1201",
+        "A paved townhouse garden with steel planters, seating and a slatted garden room in front of the house"
+      ],
+      [
+        "photos/area-london-h2-1800x1201",
+        "A walled London garden with a stone and stepping-stone terrace, large planters and seating"
+      ],
+      [
+        "photos/area-london-h3-1800x1201",
+        "A slatted timber garden room above a rendered raised bed with planting and stepping stones"
+      ],
+      [
+        "photos/area-london-h4-1800x1201",
+        "A garden room and lit stepping stones at dusk among grasses and perennials"
+      ]
+    ],
+    "band": [
+      [
+        "photos/area-london-b1-1800x1201",
+        "An outdoor kitchen with a ceramic grill against a timber fence, with copper planters and grasses"
+      ],
+      [
+        "photos/area-london-b2-1800x1201",
+        "Rattan seating on a pale stone terrace with planting around it"
+      ],
+      [
+        "photos/area-london-b3-1800x1201",
+        "Illuminated stone stepping slabs between a copper-edged water feature and a steel planter at dusk"
+      ]
+    ],
+    "intro": "London gardens are small, walled and often hard to reach, which makes every decision count. Our London work includes a Japanese-style garden with a pond and gazebo, a planted basement entrance in central London and a walled garden in the west of the city.",
+    "h2a": "Small spaces",
+    "pa": [
+      "Most London gardens are shaded, walled and overlooked, so light, access and privacy come first. Many streets sit within conservation areas, and that is checked before a design is settled."
+    ],
+    "work": "Our London work covers West London, Primrose Hill and central London. Share your postcode and what you are hoping for, and we will reply with how we could help.",
+    "ctaHead": "Tell us about your garden.",
+    "loc": "in London",
+    "panels": [
+      {
+        "h": "Drawn",
+        "p": "Small gardens leave no room for waste, so each design is measured, planned and drawn for the space and for how it will be used.",
+        "href": "london-garden-designers",
+        "link": "Garden design"
+      },
+      {
+        "h": "Built",
+        "p": "Access is often tight, so our crews plan deliveries and work carefully, from paving and walls to planting.",
+        "href": "london-landscape-gardening/west-london-landscape-gardening-services",
+        "link": "Landscaping"
+      },
+      {
+        "h": "Kept",
+        "p": "Regular maintenance visits keep a finished garden looking as it should, on a schedule agreed with you.",
+        "href": "london-landscape-gardening/west-london-garden-maintenance",
+        "link": "Garden maintenance"
+      }
+    ]
+  }
 ]
