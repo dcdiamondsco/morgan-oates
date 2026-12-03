@@ -70,7 +70,8 @@
         "href": "london-landscape-gardening/west-london-garden-maintenance",
         "link": "Garden maintenance"
       }
-    ]
+    ],
+    "noText": true
   },
   {
     "slug": "london",
