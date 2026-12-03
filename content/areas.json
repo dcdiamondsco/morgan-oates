@@ -76,10 +76,10 @@
     "slug": "london",
     "name": "London",
     "hl": "London gardens,",
-    "em": "small spaces, well made.",
+    "em": "considered, well made.",
     "metaTitle": "Garden designers and landscapers in London | Morgan Oates",
     "metaDescription": "Garden design, landscaping and maintenance for London townhouse, courtyard and walled gardens, from Morgan Oates.",
-    "sub": "A family team from Cheltenham. We design, build and maintain gardens, turning townhouse yards, courtyards and walled gardens into private, well-made outdoor rooms.",
+    "sub": "A family team from Cheltenham. We design, build and maintain gardens, turning townhouse gardens, courtyards and walled gardens into private, well-made outdoor rooms.",
     "ldArea": {
       "type": "City",
       "name": "London"
@@ -117,7 +117,7 @@
       ]
     ],
     "intro": "London gardens are small, walled and often hard to reach, which makes every decision count. Our London work includes a Japanese-style garden with a pond and gazebo, a planted basement entrance in central London and a walled garden in the west of the city.",
-    "h2a": "Small spaces",
+    "h2a": "Considered spaces",
     "pa": [
       "Most London gardens are shaded, walled and overlooked, so light, access and privacy come first. Many streets sit within conservation areas, and that is checked before a design is settled."
     ],
@@ -127,13 +127,13 @@
     "panels": [
       {
         "h": "Drawn",
-        "p": "Small gardens leave no room for waste, so each design is measured, planned and drawn for the space and for how it will be used.",
+        "p": "Every design is measured, planned and drawn for the space and for how it will be used, with nothing left to chance.",
         "href": "london-garden-designers",
         "link": "Garden design"
       },
       {
         "h": "Built",
-        "p": "Access is often tight, so our crews plan deliveries and work carefully, from paving and walls to planting.",
+        "p": "Access can be awkward, so our crews plan deliveries and work carefully, from paving and walls to planting.",
         "href": "london-landscape-gardening/west-london-landscape-gardening-services",
         "link": "Landscaping"
       },
