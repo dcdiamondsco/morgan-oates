@@ -1820,3 +1820,4 @@ html body .close.close--plain .close__cover a{color:var(--ink)!important}
 @media (max-width:899px){html:not(:has(.astage)):has(.stage__hl) body .header .nav.is-open{background:#2a1c10!important;box-shadow:0 12px 30px rgba(0,0,0,.4);border:0;z-index:50}}
 @media (max-width:899px){html body .nav__has-sub>.nav__areas{display:none!important}}
 @media (max-width:899px){html body .nav__list{display:flex!important;flex-direction:column}html body .nav__list>.nav__has-sub{order:9;margin-top:.5rem}}
+@media (max-width:899px){html:has(.gfade) .gfade__slide:first-child .gfade__img{object-position:64% 50%!important}}
