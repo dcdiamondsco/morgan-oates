@@ -1782,3 +1782,7 @@ html:has(.gfade) .gfade__slide:first-child .gfade__img{object-position:92% 50%!i
 @media (max-width:860px){.acards--img .acard:nth-child(3){order:3;display:none}}
 @media (max-width:860px){.acards .acard:has(img[src*="area-oxon-c1"]){display:none}}
 @media (max-width:899px){html body .menu-btn,html body .header .menu-btn{display:none!important}}
+@media (max-width:860px){
+.aalso{justify-content:center;text-align:center;gap:.6rem 1.2rem}
+.aalso>span{flex:0 0 100%;text-align:center}
+}
