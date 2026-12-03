@@ -1759,3 +1759,4 @@ html body .acard__n{font-family:var(--sans)}
 .amos--solo .amos__f--1{display:none}
 .amos--solo .amos__f--0{grid-column:1;grid-row:1;min-height:0;aspect-ratio:16/8}
 }
+@media (min-width:861px){.amos--solo .amos__f--0{aspect-ratio:16/9}}
