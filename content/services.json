@@ -449,7 +449,10 @@
             "photos/g-main-green-900x551",
             "A planted lawn framed by deep green borders"
           ]
-        ]
+        ],
+        "path": "london-garden-designers",
+        "metaTitle": "Garden design in Cheltenham and the Cotswolds | Morgan Oates",
+        "metaDescription": "Garden design in stages, from first site meeting and survey to concept, master plan and monitoring the build, by Morgan Oates."
       },
       {
         "id": "landscaping",
@@ -490,7 +493,10 @@
             "photos/svc-planting-800x308",
             "Red tulips among pale variegated shrubs in a planted border"
           ]
-        ]
+        ],
+        "path": "london-landscape-gardening/west-london-landscape-gardening-services",
+        "metaTitle": "Landscaping in Cheltenham and the Cotswolds | Morgan Oates",
+        "metaDescription": "Hard and soft landscaping and project management for gardens of every size, to our designs or someone else’s, by Morgan Oates."
       },
       {
         "id": "water",
@@ -510,7 +516,10 @@
             "photos/svc-water-bowl-697x268",
             "A still water bowl reflecting umbellifers and grasses"
           ]
-        ]
+        ],
+        "path": "london-landscape-gardening/garden-irrigation",
+        "metaTitle": "Garden irrigation and water features | Morgan Oates",
+        "metaDescription": "Irrigation systems, ponds, fountains and larger water features, installed during construction or added to existing gardens."
       },
       {
         "id": "lighting",
@@ -526,7 +535,10 @@
             "photos/svc-lighting-900x425",
             "A courtyard garden at dusk, with lights set into timber benches and a clipped tree in a white pot"
           ]
-        ]
+        ],
+        "path": "london-landscape-gardening/garden-lighting",
+        "metaTitle": "Garden lighting design and installation | Morgan Oates",
+        "metaDescription": "Bespoke, safe and economical garden lighting, installed by qualified electricians, so you can use the garden after dark."
       },
       {
         "id": "living-walls",
@@ -542,7 +554,10 @@
             "photos/svc-living-wall-749x431",
             "A tall living wall between red-brick buildings, with pleached trees in front"
           ]
-        ]
+        ],
+        "path": "london-landscape-gardening/living-walls",
+        "metaTitle": "Living walls | Morgan Oates",
+        "metaDescription": "Living walls for small and awkward spaces, indoors or out, from accredited Biotecture installers."
       },
       {
         "id": "maintenance",
@@ -559,7 +574,10 @@
             "photos/svc-maintenance-800x308",
             "An old metal rake with a yellow autumn leaf caught in its tines"
           ]
-        ]
+        ],
+        "path": "london-landscape-gardening/west-london-garden-maintenance",
+        "metaTitle": "Garden maintenance in Cheltenham and the Cotswolds | Morgan Oates",
+        "metaDescription": "Weekly, fortnightly or monthly garden maintenance visits, plus advice and a six-month garden health check."
       }
     ]
   }

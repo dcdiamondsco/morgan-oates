@@ -29,7 +29,7 @@ let CUR = ''; // path of the page being rendered ('' = home)
 
 const rel = (to) => '../'.repeat(CUR.split('/').filter(Boolean).length) + to;
 const areas = read('areas.json');
-const LOCAL_ONLY = new Set(['london-landscape-gardening', 'privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
+const LOCAL_ONLY = new Set(['london-landscape-gardening', 'london-garden-designers', 'london-landscape-gardening/west-london-landscape-gardening-services', 'london-landscape-gardening/garden-irrigation', 'london-landscape-gardening/garden-lighting', 'london-landscape-gardening/living-walls', 'london-landscape-gardening/west-london-garden-maintenance', 'privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
 const href = (to) => (to && !LOCAL_ONLY.has(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
 const asset = (to) => (LINKS === 'files' ? rel(to) : '/' + to);
 
@@ -317,6 +317,7 @@ function serviceBody(s) {
 ${relatedBlock(s.related)}${cta()}`;
 }
 for (const s of Object.values(svc.pages)) {
+  if (svc.page.services.some((n) => n.path === s.path)) continue; // built below in the new style
   CUR = s.path;
   add(s.path, layout({ title: s.metaTitle, desc: s.metaDescription, path: s.path, body: serviceBody(s), ogImage: s.image }));
 }
@@ -330,34 +331,58 @@ for (const s of Object.values(svc.pages)) {
     <p class="stage__sub">${esc(sp.sub)}</p>
     <p class="stage__cta"><a class="stage__link" href="#services-list">Our services</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
   </div>`;
-  const jump = `<nav class="svc-jump" aria-label="Services on this page"><ol>${sp.services.map((s) => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join('')}</ol></nav>`;
+  const hero = (w) => `
+<section class="stage stage--video stage--photo astage" aria-labelledby="hero-h">
+  ${sp.hero.map(([k, alt], i) => pic(k, { alt, cls: 'stage__slide', eager: i === 0, sizes: '100vw', style: `--i:${i};--b:.74` })).join('\n  ')}
+  <div class="stage__veil"></div>${w}
+</section>`;
   const block = (s, i) => {
-    let inner = `<p class="svc__lede">${esc(s.lede)}</p>${para(s.p)}`;
+    let inner = para(s.p); // lede is already in the hero
     if (s.parts) inner += `<dl class="svc__parts">${s.parts.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
     if (s.steps) inner += `<ol class="steps svc__steps">${s.steps.map(([t, d], k) => `<li><span class="steps__n" aria-hidden="true">${String(k + 1).padStart(2, '0')}</span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></li>`).join('')}</ol>`;
     if (s.schedule) inner += `<h3 class="svc__sub">Example maintenance schedule</h3><div class="sched svc__sched">${svc.schedule.map(([f, items]) => `<div><h4>${f}</h4><ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="note">An example only. Tasks vary with the season and the garden, and are agreed with you.</p>`;
     const figs = s.images.map(([k, alt]) => `<figure class="svc__f">${pic(k, { alt, sizes: '(min-width: 900px) 55vw, 100vw' })}</figure>`).join('');
-    return `<article class="svc${i % 2 ? ' svc--flip' : ''}" id="${s.id}" aria-labelledby="${s.id}-h">
+    return `<article class="svc svc--solo" id="${s.id}">
   <div class="svc__media${s.images.length > 1 ? ' svc__media--stack' : ''}">${figs}</div>
-  <div class="svc__t"><p class="svc__k"><span class="svc__n">${String(i + 1).padStart(2, '0')}</span> ${esc(s.kicker)}</p><h2 id="${s.id}-h" class="svc__h">${esc(s.h)}</h2>${inner}</div>
+  <div class="svc__t">${inner}</div>
 </article>`;
   };
+  // overview: short intro + one card per service
+  const cards = sp.services.map((s, i) => `<li class="svcard"><a href="${href(s.path)}"><span class="svcard__img">${pic(s.images[0][0], { alt: s.images[0][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</span><span class="svcard__b"><span class="svc__k"><span class="svc__n">${String(i + 1).padStart(2, '0')}</span> ${esc(s.kicker)}</span><span class="svcard__h">${esc(s.h)}</span><span class="svcard__p">${esc(s.lede)}</span><span class="svcard__more">Read more <span aria-hidden="true">&rarr;</span></span></span></a></li>`).join('');
   add(o.path, layout({
     title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true, dark: true,
-    ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
-    body: `
-<section class="stage stage--video stage--photo astage" aria-labelledby="hero-h">
-  ${sp.hero.map(([k, alt], i) => pic(k, { alt, cls: 'stage__slide', eager: i === 0, sizes: '100vw', style: `--i:${i};--b:.74` })).join('\n  ')}
-  <div class="stage__veil"></div>${words}
-</section>` + `
+    ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
+    body: hero(words) + `
 <div class="abody svcs" id="services-list">
-<section class="wrap alead alead--sm"><p class="alead__p">${esc(sp.intro)}</p>${jump}</section>
-<div class="wrap svc__list">
-${sp.services.map(block).join('\n')}
-</div>
+<section class="wrap alead alead--sm"><p class="alead__p">${esc(sp.intro)}</p></section>
+<div class="wrap"><ul class="svcards">${cards}</ul></div>
 </div>
 ${cta()}`
   }));
+  // one page per service, at the live site's URLs
+  sp.services.forEach((s, i) => {
+    CUR = s.path;
+    const w = `
+  <div class="wrap stage__in">
+    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">Services &middot; ${String(i + 1).padStart(2, '0')}</span><span class="stage__hl">${esc(s.h)}</span></h1>
+    <p class="stage__sub">${esc(s.lede)}</p>
+    <p class="stage__cta"><a class="stage__link" href="#${s.id}">Read more</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
+  </div>`;
+    const others = sp.services.filter((x) => x !== s).map((x) => `<li><a href="${href(x.path)}">${esc(x.h)}</a></li>`).join('');
+    add(s.path, layout({
+      title: s.metaTitle, desc: s.metaDescription, path: s.path, ogImage: null, compact: true, dark: true,
+      ld: { '@context': 'https://schema.org', '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin }, areaServed: ['Cheltenham', 'The Cotswolds', 'Oxfordshire', 'London'] },
+      body: hero(w) + `
+<div class="abody svcs">
+<div class="wrap svc__list">
+<p class="svc__back"><a href="${href(o.path)}"><span aria-hidden="true">&larr;</span> All services</a></p>
+${block(s, i)}
+<nav class="svc-more" aria-label="Other services"><h2 class="svc__sub">Other services</h2><ul>${others}</ul></nav>
+</div>
+</div>
+${cta()}`
+    }));
+  });
 }
 
 
