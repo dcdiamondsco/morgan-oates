@@ -95,7 +95,7 @@ ${dark ? '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="ap
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : ''}
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ink-brown" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .43  0 0 0 0 .26  0 0 0 0 .15  -1.3 -1.3 -1.3 0 2.6"/></filter><filter id="ink-white" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -1.3 -1.3 -1.3 0 2.6"/></filter></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="ink-brown" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .14  0 0 0 0 .29  0 0 0 0 .19  -1.3 -1.3 -1.3 0 2.6"/></filter><filter id="ink-white" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -1.3 -1.3 -1.3 0 2.6"/></filter></defs></svg>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header${dark ? ' header--over' : ''}"${bare ? ' hidden' : ''}>
   <div class="header__in">
@@ -332,7 +332,7 @@ for (const s of Object.values(svc.pages)) {
   const rows = sp.services.map((s) => `<li class="sx__row"><a class="sx__a" href="${href(s.path)}" data-svc="${s.id}">
       <span class="sx__t">${esc(s.h)}</span><span class="sx__d">${esc(s.lede)}</span><span class="sx__arr" aria-hidden="true"></span>
       <span class="sx__thumb">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</span></a></li>`).join('');
-  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}">${pic(s.images[0][0], { alt: '', sizes: '420px' })}</figure>`).join('');
+  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</figure>`).join('');
   add(o.path, layout({
     title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true,
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
@@ -342,8 +342,8 @@ for (const s of Object.values(svc.pages)) {
   <h1 class="sx__h">${words('Design, build')} <em>${words('and care.')}</em></h1>
   <p class="sx__intro sx-in" style="--d:6">${esc(sp.intro)}</p>
 </header>
-<nav class="wrap sx__index" aria-label="Our services"><ul class="sx__list">${rows}</ul></nav>
-<div class="sx__float" aria-hidden="true">${floats}</div>
+<section class="sx__menu"><div class="sx__bg" aria-hidden="true">${floats}</div>
+<nav class="wrap sx__index" aria-label="Our services"><ul class="sx__list">${rows}</ul></nav></section>
 </div>
 ${cta()}${SCRIPT}`
   }));
