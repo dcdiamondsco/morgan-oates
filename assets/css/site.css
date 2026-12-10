@@ -2070,3 +2070,10 @@ html{scroll-behavior:smooth}
  .cdiscuss .cform__or{gap:.6rem}
  .cdiscuss .cform__b2{height:clamp(2.4rem,5.2vh,3rem)}
 }
+/* Contact: both boxes match in height */
+@media (min-width:900px){
+ .cgrid{align-items:stretch}
+ .cdiscuss{display:flex;flex-direction:column;justify-content:center}
+ .cdiscuss .cform__or{margin:0;gap:clamp(.6rem,2vh,1rem)}
+ .cdiscuss__h{margin-bottom:clamp(.8rem,2.4vh,1.3rem)}
+}
