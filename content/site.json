@@ -15,7 +15,14 @@
   "formEndpointNote": "Set to a form-handling URL (for example a Formspree or Netlify Forms endpoint) to enable sending. Leave empty and the form will not claim to send anything.",
   "vimeoId": "480713474",
   "social": [
-    { "label": "Facebook", "url": "http://facebook.com/pages/Morgan-Oates-ltd/146988758726192?ref=hl" },
-    { "label": "X / Twitter", "url": "https://twitter.com/MorganOatesLtd" }
-  ]
+    {
+      "label": "Facebook",
+      "url": "http://facebook.com/pages/Morgan-Oates-ltd/146988758726192?ref=hl"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://twitter.com/MorganOatesLtd"
+    }
+  ],
+  "gtmId": "GTM-MGRS5B9R"
 }
