@@ -322,65 +322,62 @@ for (const s of Object.values(svc.pages)) {
   add(s.path, layout({ title: s.metaTitle, desc: s.metaDescription, path: s.path, body: serviceBody(s), ogImage: s.image }));
 }
 {
-  // SERVICES PAGE (live URL kept: /london-landscape-gardening). Photo-led, same look as the area pages.
+  // SERVICES (live URLs kept). Editorial index + one page per service. No hero, no numbering.
   const o = svc.overview, sp = svc.page;
+  const VT = `<style>@view-transition{navigation:auto}</style>`;
+  const SCRIPT = `<script>${fs.readFileSync(path.join(ROOT, 'assets/js/services.js'), 'utf8')}</script>`;
+  const words = (t) => esc(t).split(' ').map((w, i) => `<span class="sx-w"><span style="--d:${i}">${w}</span></span>`).join(' ');
+  // overview
   CUR = o.path;
-  const words = `
-  <div class="wrap stage__in">
-    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">${esc(sp.kicker)}</span><span class="stage__hl">${esc(sp.hl)}<br><em>${esc(sp.em)}</em></span></h1>
-    <p class="stage__sub">${esc(sp.sub)}</p>
-    <p class="stage__cta"><a class="stage__link" href="#services-list">Our services</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
-  </div>`;
-  const hero = (w) => `
-<section class="stage stage--video stage--photo astage" aria-labelledby="hero-h">
-  ${sp.hero.map(([k, alt], i) => pic(k, { alt, cls: 'stage__slide', eager: i === 0, sizes: '100vw', style: `--i:${i};--b:.74` })).join('\n  ')}
-  <div class="stage__veil"></div>${w}
-</section>`;
-  const block = (s, i) => {
-    let inner = para(s.p); // lede is already in the hero
-    if (s.parts) inner += `<dl class="svc__parts">${s.parts.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
-    if (s.steps) inner += `<ol class="steps svc__steps">${s.steps.map(([t, d], k) => `<li><span class="steps__n" aria-hidden="true">${String(k + 1).padStart(2, '0')}</span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></li>`).join('')}</ol>`;
-    if (s.schedule) inner += `<h3 class="svc__sub">Example maintenance schedule</h3><div class="sched svc__sched">${svc.schedule.map(([f, items]) => `<div><h4>${f}</h4><ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="note">An example only. Tasks vary with the season and the garden, and are agreed with you.</p>`;
-    const figs = s.images.map(([k, alt]) => `<figure class="svc__f">${pic(k, { alt, sizes: '(min-width: 900px) 55vw, 100vw' })}</figure>`).join('');
-    return `<article class="svc svc--solo" id="${s.id}">
-  <div class="svc__media${s.images.length > 1 ? ' svc__media--stack' : ''}">${figs}</div>
-  <div class="svc__t">${inner}</div>
-</article>`;
-  };
-  // overview: short intro + one card per service
-  const cards = sp.services.map((s, i) => `<li class="svcard"><a href="${href(s.path)}"><span class="svcard__img">${pic(s.images[0][0], { alt: s.images[0][1], sizes: '(min-width: 900px) 30vw, 100vw' })}</span><span class="svcard__b"><span class="svc__k"><span class="svc__n">${String(i + 1).padStart(2, '0')}</span> ${esc(s.kicker)}</span><span class="svcard__h">${esc(s.h)}</span><span class="svcard__p">${esc(s.lede)}</span><span class="svcard__more">Read more <span aria-hidden="true">&rarr;</span></span></span></a></li>`).join('');
+  const rows = sp.services.map((s) => `<li class="sx__row"><a class="sx__a" href="${href(s.path)}" data-svc="${s.id}">
+      <span class="sx__t">${esc(s.h)}</span><span class="sx__d">${esc(s.lede)}</span><span class="sx__arr" aria-hidden="true"></span>
+      <span class="sx__thumb">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</span></a></li>`).join('');
+  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}">${pic(s.images[0][0], { alt: '', sizes: '420px' })}</figure>`).join('');
   add(o.path, layout({
-    title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true, dark: true,
+    title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true,
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
-    body: hero(words) + `
-<div class="abody svcs" id="services-list">
-<section class="wrap alead alead--sm"><p class="alead__p">${esc(sp.intro)}</p></section>
-<div class="wrap"><ul class="svcards">${cards}</ul></div>
+    body: `${VT}<div class="sx">
+<header class="wrap sx__head">
+  <p class="sx__k sx-in">Services</p>
+  <h1 class="sx__h">${words('Design, build')} <em>${words('and care.')}</em></h1>
+  <p class="sx__intro sx-in" style="--d:6">${esc(sp.intro)}</p>
+</header>
+<nav class="wrap sx__index" aria-label="Our services"><ul class="sx__list">${rows}</ul></nav>
+<div class="sx__float" aria-hidden="true">${floats}</div>
 </div>
-${cta()}`
+${cta()}${SCRIPT}`
   }));
-  // one page per service, at the live site's URLs
+  // one page per service
   sp.services.forEach((s, i) => {
     CUR = s.path;
-    const w = `
-  <div class="wrap stage__in">
-    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">Services &middot; ${String(i + 1).padStart(2, '0')}</span><span class="stage__hl">${esc(s.h)}</span></h1>
-    <p class="stage__sub">${esc(s.lede)}</p>
-    <p class="stage__cta"><a class="stage__link" href="#${s.id}">Read more</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
-  </div>`;
-    const others = sp.services.filter((x) => x !== s).map((x) => `<li><a href="${href(x.path)}">${esc(x.h)}</a></li>`).join('');
+    const next = sp.services[(i + 1) % sp.services.length];
+    let inner = para(s.p);
+    if (s.parts) inner += `<dl class="sd__parts">${s.parts.map(([t, d]) => `<div class="sd-up"><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
+    if (s.steps) inner += `<h2 class="sd__sub sd-up">How it works</h2><ol class="sd__steps">${s.steps.map(([t, d]) => `<li class="sd-up"><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ol>`;
+    if (s.schedule) inner += `<h2 class="sd__sub sd-up">Example maintenance schedule</h2><div class="sd__sched">${svc.schedule.map(([f, items]) => `<div class="sd-up"><h3>${f}</h3><ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="note sd-up">An example only. Tasks vary with the season and the garden, and are agreed with you.</p>`;
+    const [main, ...rest] = s.images;
+    const strip = rest.length ? `<div class="wrap sd__strip sd__strip--${rest.length}">${rest.map(([k, alt]) => `<figure class="sd__sf sd-wipe">${pic(k, { alt, sizes: '(min-width: 900px) 45vw, 100vw' })}</figure>`).join('')}</div>` : '';
+    const others = sp.services.filter((x) => x !== s).map((x) => `<li><a href="${href(x.path)}" data-svc="${x.id}">${esc(x.h)}</a></li>`).join('');
     add(s.path, layout({
-      title: s.metaTitle, desc: s.metaDescription, path: s.path, ogImage: null, compact: true, dark: true,
+      title: s.metaTitle, desc: s.metaDescription, path: s.path, ogImage: null, compact: true,
       ld: { '@context': 'https://schema.org', '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin }, areaServed: ['Cheltenham', 'The Cotswolds', 'Oxfordshire', 'London'] },
-      body: hero(w) + `
-<div class="abody svcs">
-<div class="wrap svc__list">
-<p class="svc__back"><a href="${href(o.path)}"><span aria-hidden="true">&larr;</span> All services</a></p>
-${block(s, i)}
-<nav class="svc-more" aria-label="Other services"><h2 class="svc__sub">Other services</h2><ul>${others}</ul></nav>
-</div>
-</div>
-${cta()}`
+      body: `${VT}<article class="sd" data-svc="${s.id}">
+<header class="wrap sd__head">
+  <div class="sd__title">
+    <p class="sd__back sx-in"><a href="${href(o.path)}">Services</a></p>
+    <h1 class="sd__h">${words(s.h)}</h1>
+    <p class="sd__lede sx-in" style="--d:5">${esc(s.lede)}</p>
+  </div>
+  <figure class="sd__hero${dims(main[0]).h > dims(main[0]).w ? ' sd__hero--tall' : ''}">${pic(main[0], { alt: main[1], eager: true, sizes: '(min-width: 900px) 58vw, 100vw' })}</figure>
+</header>
+<div class="wrap sd__body"><div class="sd__text">${inner}</div></div>
+${strip}
+<nav class="wrap sd__more" aria-label="Other services">
+  <a class="sd__next" href="${href(next.path)}" data-svc="${next.id}"><span class="sd__next-k">Next</span><span class="sd__next-t">${esc(next.h)}</span><span class="sx__arr" aria-hidden="true"></span></a>
+  <ul class="sd__others">${others}</ul>
+</nav>
+</article>
+${cta()}${SCRIPT}`
     }));
   });
 }
