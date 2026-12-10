@@ -2044,3 +2044,29 @@ html{scroll-behavior:smooth}
 .sd__next-t{font-size:clamp(1.9rem,4.4vw,3.8rem)}
 .sx__bg::after{background:linear-gradient(90deg,rgba(14,26,18,.78) 0%,rgba(14,26,18,.6) 60%,rgba(14,26,18,.5) 100%)}
 .sx__menu.is-lit .sx__row:not(.is-cur) .sx__t,.sx__menu.is-lit .sx__row:not(.is-cur) .sx__d,.sx__menu.is-lit .sx__row:not(.is-cur) .sx__arr{opacity:.45}
+
+/* Contact: whole page fits one screen on desktop and laptop */
+@media (min-width:900px){
+ .stage__in.stage__in--form{padding-top:clamp(5.2rem,11vh,7rem);padding-bottom:1.2rem}
+ .cgrid{gap:1.5rem;align-items:flex-start;max-width:62rem;margin-inline:auto}
+ .cform{max-width:none;flex:1 1 auto;display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;padding:clamp(1rem,2.6vh,1.6rem) 1.5rem}
+ .cform>*{grid-column:1/-1;min-width:0}
+ .cform .cform__h{font-size:clamp(1.5rem,3.6vh,2.1rem);margin:0 0 clamp(.5rem,1.6vh,.9rem)}
+ .cform>.cfield:nth-of-type(1),.cform>.cfield:nth-of-type(2){grid-column:auto}
+ .cform .cfield{margin-bottom:clamp(.45rem,1.4vh,.8rem)}
+ .cform .cfield label{margin-bottom:.25rem}
+ .cform .cfield input{height:clamp(2.4rem,5.2vh,3rem)}
+ .cform .cfield textarea{min-height:0;height:clamp(3.6rem,11vh,6rem)}
+ .cform .cfile{grid-column:1;margin-bottom:0;align-self:end}
+ .cform .cfile__row{display:flex;align-items:center;gap:.8rem}
+ .cform .cfile__hint{display:none}
+ .cform .cfield .cfile__b{min-height:0;height:clamp(2.4rem,5.2vh,3rem);flex-direction:row;gap:.6rem;padding:0 1rem}
+ .cform .cform__btn{grid-column:2;height:clamp(2.4rem,5.2vh,3rem);margin:0;width:100%;align-self:end}
+ .cform .form__status,.cform .cform__alt{grid-column:1/-1}
+ .cform .cform__alt{margin-top:clamp(.5rem,1.5vh,.9rem)}
+ .cform noscript{grid-column:1/-1}
+ .cdiscuss{flex:0 0 15.5rem;max-width:none;margin-left:0;padding:clamp(1rem,2.6vh,1.6rem) 1.2rem}
+ .cdiscuss__h{margin-bottom:.9rem}
+ .cdiscuss .cform__or{gap:.6rem}
+ .cdiscuss .cform__b2{height:clamp(2.4rem,5.2vh,3rem)}
+}
