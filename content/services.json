@@ -387,5 +387,180 @@
         "Tree maintenance"
       ]
     ]
-  ]
+  ],
+  "page": {
+    "kicker": "Services",
+    "hl": "Design, build",
+    "em": "and care.",
+    "sub": "Garden design, landscaping and maintenance, offered together or on their own.",
+    "intro": "Some clients bring us a garden to design. Others bring a design to build, or an established garden to keep. Our own team carries the work from the first site meeting to the finished garden, and keeps looking after it afterwards.",
+    "hero": [
+      [
+        "photos/gallery-07-kew-1800x1201",
+        "A garden lit at dusk, with stepped stone paving, a terracotta urn and corten steel planters"
+      ],
+      [
+        "photos/gallery-01-peak-1300x974",
+        "A contemporary garden with a raised pool, bronze geese and a driftwood ring"
+      ],
+      [
+        "photos/wheat-sunrise-1600x900",
+        "Sunrise over a wheat field in warm golden light"
+      ],
+      [
+        "photos/gallery-06-kew-1440x1800",
+        "A timber garden sauna lit at dusk beside a copper-lit water feature and stone steps"
+      ]
+    ],
+    "services": [
+      {
+        "id": "design",
+        "kicker": "Design",
+        "h": "Garden design",
+        "lede": "A design that comes from the site and the people who will use it, drawn up in stages and carried through to the finished garden.",
+        "p": [
+          "Good design develops in stages, and the designer should see the space and meet you face to face. Depending on what you need, the service can cover drawing, planning, surveying, planting design and site management, and it can run on into construction and aftercare.",
+          "Ania Pawlowska leads garden design and soft landscaping. Her Moroccan-inspired garden Oasis of Peace was one of five APL Avenue Show Gardens at BBC Gardeners’ World Live in 2019."
+        ],
+        "steps": [
+          [
+            "Consultation",
+            "We meet on site to understand the space and what you want from it, and write this up as the brief."
+          ],
+          [
+            "Survey",
+            "Once the brief is agreed, we arrange a site survey, unless you already have one."
+          ],
+          [
+            "Concept",
+            "Mood boards and 3D visuals show the proposed style, planting and landscape ideas, before plants and materials are fixed."
+          ],
+          [
+            "Master plan",
+            "A scaled, detailed plan and written specification, ready for construction."
+          ],
+          [
+            "Project monitoring",
+            "The designer oversees the build to make sure it follows the plan. Any additional services are quoted in advance."
+          ]
+        ],
+        "images": [
+          [
+            "photos/g-main-green-900x551",
+            "A planted lawn framed by deep green borders"
+          ]
+        ]
+      },
+      {
+        "id": "landscaping",
+        "kicker": "Build",
+        "h": "Landscaping",
+        "lede": "Construction for gardens of every size, to our own designs or to someone else’s.",
+        "p": [
+          "Our portfolio runs from Chelsea Flower Show gardens and stands to roof terraces, shop and event installations, town house gardens, country gardens and holiday homes in France and Ibiza."
+        ],
+        "parts": [
+          [
+            "Hard landscaping",
+            "The heavy work: excavation and groundworks, stone and brickwork, paving, carpentry, tree surgery and electrical installation."
+          ],
+          [
+            "Soft landscaping",
+            "The finer work: planting, lawns, flower arranging and horticulture."
+          ],
+          [
+            "Project management",
+            "We aim to deliver efficiently and within budget, keep disruption to a minimum and keep you informed throughout. Build quality is what lets a garden last for many years."
+          ],
+          [
+            "Overseas gardens",
+            "We have managed projects in France and elsewhere in Europe, and offer consultancy to clients building a holiday-home garden abroad who want a UK firm involved."
+          ]
+        ],
+        "images": [
+          [
+            "photos/svc-groundworks-800x308",
+            "A mini digger levelling ground for a new garden"
+          ],
+          [
+            "photos/svc-decking-800x308",
+            "Timber framing laid out for a new deck"
+          ],
+          [
+            "photos/svc-planting-800x308",
+            "Red tulips among pale variegated shrubs in a planted border"
+          ]
+        ]
+      },
+      {
+        "id": "water",
+        "kicker": "Water",
+        "h": "Irrigation and water features",
+        "lede": "Systems that keep a garden healthy in any weather, and water that gives it a focal point.",
+        "p": [
+          "We fit irrigation tailored to each garden, from a simple drench system to a computer-controlled one, including rainwater harvesting, drip irrigation and lawn sprinklers. It is best installed during construction so the pipework stays hidden, but it can be added to an existing garden with little disruption. Buried lines can be damaged by digging, so our maintenance team checks systems are working properly.",
+          "Fountains, ponds and bird baths bring a focal point and a calm atmosphere. We build ponds and larger features into a garden’s foundations so they sit naturally in the finished landscape, with watertight brick or stone surrounds, built-in overflows for heavy rain, and advice on planting for pond conditions."
+        ],
+        "images": [
+          [
+            "photos/svc-pond-697x268",
+            "A round brick-edged pond with a small fountain, set in shade planting beside a timber deck"
+          ],
+          [
+            "photos/svc-water-bowl-697x268",
+            "A still water bowl reflecting umbellifers and grasses"
+          ]
+        ]
+      },
+      {
+        "id": "lighting",
+        "kicker": "Light",
+        "h": "Garden lighting",
+        "lede": "Lighting that lets you use and see the garden after dark.",
+        "p": [
+          "We design and install bespoke garden lighting that is safe and economical. It can pick out structure, planting and architectural details, give the garden a different character at night, and turn it into an extra room for the evening.",
+          "Controls can link to your home lighting, a remote control, or a phone or tablet. Installation is by qualified electricians to current standards, with certificates on completion, using fittings from suppliers including Hunza, Collingwood, Louis Poulsen and Oase."
+        ],
+        "images": [
+          [
+            "photos/svc-lighting-900x425",
+            "A courtyard garden at dusk, with lights set into timber benches and a clipped tree in a white pot"
+          ]
+        ]
+      },
+      {
+        "id": "living-walls",
+        "kicker": "Green walls",
+        "h": "Living walls",
+        "lede": "Planting on the vertical, for spaces that have no room for borders.",
+        "p": [
+          "A living wall is a wall partly or fully covered with plants rooted in soil and kept alive by a built-in watering system. It can be indoors or out, free-standing or fixed to an existing wall, and almost any size, so a plain brick wall can become a wall of foliage and flowers.",
+          "We are accredited installers of Biotecture living walls, and use good-quality products so that each installation thrives and lasts."
+        ],
+        "images": [
+          [
+            "photos/svc-living-wall-749x431",
+            "A tall living wall between red-brick buildings, with pleached trees in front"
+          ]
+        ]
+      },
+      {
+        "id": "maintenance",
+        "kicker": "Care",
+        "h": "Garden maintenance",
+        "lede": "Regular visits that keep an established garden in good condition all year.",
+        "p": [
+          "Our maintenance team visits weekly, fortnightly or monthly, depending on the size of the garden, on a schedule agreed with you. Tasks change with the season, and the team assesses what is needed at the start of each visit.",
+          "Some clients hand the garden over to us completely. Others like to do some of the work themselves, and we can help and advise, including with a six-month garden health check."
+        ],
+        "schedule": true,
+        "images": [
+          [
+            "photos/g-green-900x599",
+            "A well-kept green garden"
+          ]
+        ]
+      }
+    ]
+  }
 }

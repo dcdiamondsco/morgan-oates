@@ -29,7 +29,7 @@ let CUR = ''; // path of the page being rendered ('' = home)
 
 const rel = (to) => '../'.repeat(CUR.split('/').filter(Boolean).length) + to;
 const areas = read('areas.json');
-const LOCAL_ONLY = new Set(['privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
+const LOCAL_ONLY = new Set(['london-landscape-gardening', 'privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
 const href = (to) => (to && !LOCAL_ONLY.has(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
 const asset = (to) => (LINKS === 'files' ? rel(to) : '/' + to);
 
@@ -59,6 +59,7 @@ const NAV = () => `
 <nav class="nav" id="site-nav" aria-label="Main">
   <ul class="nav__list">
     <li class="nav__has-sub"><a class="nav__areas" href="${href('')}"${areas.some((a) => a.slug === CUR) ? ' aria-current="page"' : ''}>Locations</a><ul class="nav__sub"><li><a href="${href('')}">The Cotswolds</a></li>${areas.map((a) => `<li><a href="${href(a.slug)}">${esc(a.name)}</a></li>`).join('')}</ul></li>
+    <li><a class="nav__services" href="${href('london-landscape-gardening')}"${CUR === 'london-landscape-gardening' ? ' aria-current="page"' : ''}>Services</a></li>
     <li><a class="nav__gallery" href="${href('projects')}"${CUR === 'projects' ? ' aria-current="page"' : ''}>Gallery</a></li>
     <li><a class="nav__team" href="${href('west-london-landscape-gardeners')}"${CUR === 'west-london-landscape-gardeners' ? ' aria-current="page"' : ''}>The Team</a></li>
     <li><a class="nav__contact" href="${href('contact')}"${CUR === 'contact' ? ' aria-current="page"' : ''}>Contact</a></li>
@@ -320,13 +321,42 @@ for (const s of Object.values(svc.pages)) {
   add(s.path, layout({ title: s.metaTitle, desc: s.metaDescription, path: s.path, body: serviceBody(s), ogImage: s.image }));
 }
 {
-  const o = svc.overview;
-  const tiles = Object.values(svc.pages).map((s, i) => `<li class="ov__item"><a href="${href(s.path)}"><span class="ov__n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="ov__t">${esc(s.title)}</span><span class="ov__d">${esc(s.lede)}</span></a></li>`).join('');
+  // SERVICES PAGE (live URL kept: /london-landscape-gardening). Photo-led, same look as the area pages.
+  const o = svc.overview, sp = svc.page;
+  CUR = o.path;
+  const words = `
+  <div class="wrap stage__in">
+    <h1 id="hero-h" class="stage__h"><span class="stage__kicker">${esc(sp.kicker)}</span><span class="stage__hl">${esc(sp.hl)}<br><em>${esc(sp.em)}</em></span></h1>
+    <p class="stage__sub">${esc(sp.sub)}</p>
+    <p class="stage__cta"><a class="stage__link" href="#services-list">Our services</a><a class="stage__link" href="${href('contact')}">Discuss your garden</a></p>
+  </div>`;
+  const jump = `<nav class="svc-jump" aria-label="Services on this page"><ol>${sp.services.map((s) => `<li><a href="#${s.id}">${esc(s.h)}</a></li>`).join('')}</ol></nav>`;
+  const block = (s, i) => {
+    let inner = `<p class="svc__lede">${esc(s.lede)}</p>${para(s.p)}`;
+    if (s.parts) inner += `<dl class="svc__parts">${s.parts.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('')}</dl>`;
+    if (s.steps) inner += `<ol class="steps svc__steps">${s.steps.map(([t, d], k) => `<li><span class="steps__n" aria-hidden="true">${String(k + 1).padStart(2, '0')}</span><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></li>`).join('')}</ol>`;
+    if (s.schedule) inner += `<h3 class="svc__sub">Example maintenance schedule</h3><div class="sched svc__sched">${svc.schedule.map(([f, items]) => `<div><h4>${f}</h4><ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="note">An example only. Tasks vary with the season and the garden, and are agreed with you.</p>`;
+    const figs = s.images.map(([k, alt]) => `<figure class="svc__f">${pic(k, { alt, sizes: '(min-width: 900px) 55vw, 100vw' })}</figure>`).join('');
+    return `<article class="svc${i % 2 ? ' svc--flip' : ''}" id="${s.id}" aria-labelledby="${s.id}-h">
+  <div class="svc__media${s.images.length > 1 ? ' svc__media--stack' : ''}">${figs}</div>
+  <div class="svc__t"><p class="svc__k"><span class="svc__n">${String(i + 1).padStart(2, '0')}</span> ${esc(s.kicker)}</p><h2 id="${s.id}-h" class="svc__h">${esc(s.h)}</h2>${inner}</div>
+</article>`;
+  };
   add(o.path, layout({
-    title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: o.image,
-    body: `<section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Services', null]])}<p class="kicker">Services</p><h1>Design, build and care</h1><p class="lede">${esc(o.lede)}</p></div></section>
-<div class="wrap"><figure class="phead__fig reveal" style="--w:900">${pic(o.image, { alt: o.imageAlt, eager: true, sizes: '(min-width: 900px) 70vw, 100vw' })}</figure></div>
-<div class="wrap"><ul class="ov">${tiles}</ul></div>${cta()}`
+    title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true, dark: true,
+    ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
+    body: `
+<section class="stage stage--video stage--photo astage" aria-labelledby="hero-h">
+  ${sp.hero.map(([k, alt], i) => pic(k, { alt, cls: 'stage__slide', eager: i === 0, sizes: '100vw', style: `--i:${i};--b:.74` })).join('\n  ')}
+  <div class="stage__veil"></div>${words}
+</section>` + `
+<div class="abody svcs" id="services-list">
+<section class="wrap alead alead--sm"><p class="alead__p">${esc(sp.intro)}</p>${jump}</section>
+<div class="wrap svc__list">
+${sp.services.map(block).join('\n')}
+</div>
+</div>
+${cta()}`
   }));
 }
 
