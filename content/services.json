@@ -460,7 +460,8 @@
         ],
         "path": "london-garden-designers",
         "metaTitle": "Garden design in Cheltenham and the Cotswolds | Morgan Oates",
-        "metaDescription": "Garden design in stages, from first site meeting and survey to concept, master plan and monitoring the build, by Morgan Oates."
+        "metaDescription": "Garden design in stages, from first site meeting and survey to concept, master plan and monitoring the build, by Morgan Oates.",
+        "tone": "light"
       },
       {
         "id": "landscaping",
@@ -504,7 +505,8 @@
         ],
         "path": "london-landscape-gardening/west-london-landscape-gardening-services",
         "metaTitle": "Landscaping in Cheltenham and the Cotswolds | Morgan Oates",
-        "metaDescription": "Hard and soft landscaping and project management for gardens of every size, to our designs or someone else’s, by Morgan Oates."
+        "metaDescription": "Hard and soft landscaping and project management for gardens of every size, to our designs or someone else’s, by Morgan Oates.",
+        "tone": "dark"
       },
       {
         "id": "water",
@@ -531,7 +533,8 @@
         ],
         "path": "london-landscape-gardening/garden-irrigation",
         "metaTitle": "Garden irrigation and water features | Morgan Oates",
-        "metaDescription": "Irrigation systems, ponds, fountains and larger water features, installed during construction or added to existing gardens."
+        "metaDescription": "Irrigation systems, ponds, fountains and larger water features, installed during construction or added to existing gardens.",
+        "tone": "dark"
       },
       {
         "id": "lighting",
@@ -550,7 +553,8 @@
         ],
         "path": "london-landscape-gardening/garden-lighting",
         "metaTitle": "Garden lighting design and installation | Morgan Oates",
-        "metaDescription": "Bespoke, safe and economical garden lighting, installed by qualified electricians, so you can use the garden after dark."
+        "metaDescription": "Bespoke, safe and economical garden lighting, installed by qualified electricians, so you can use the garden after dark.",
+        "tone": "dark"
       },
       {
         "id": "living-walls",
@@ -569,7 +573,8 @@
         ],
         "path": "london-landscape-gardening/living-walls",
         "metaTitle": "Living walls | Morgan Oates",
-        "metaDescription": "Living walls for small and awkward spaces, indoors or out, from accredited Biotecture installers."
+        "metaDescription": "Living walls for small and awkward spaces, indoors or out, from accredited Biotecture installers.",
+        "tone": "dark"
       },
       {
         "id": "maintenance",
@@ -589,7 +594,8 @@
         ],
         "path": "london-landscape-gardening/west-london-garden-maintenance",
         "metaTitle": "Garden maintenance in Cheltenham and the Cotswolds | Morgan Oates",
-        "metaDescription": "Weekly, fortnightly or monthly garden maintenance visits, plus advice and a six-month garden health check."
+        "metaDescription": "Weekly, fortnightly or monthly garden maintenance visits, plus advice and a six-month garden health check.",
+        "tone": "dark"
       }
     ]
   }

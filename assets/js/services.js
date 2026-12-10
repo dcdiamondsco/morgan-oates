@@ -25,6 +25,7 @@
     var show = function (a) {
       Object.keys(figs).forEach(function (k) { figs[k].classList.toggle('is-active', k === a.dataset.svc); });
       [].forEach.call(list.children, function (li) { li.classList.toggle('is-cur', li === a.parentNode); });
+      menu.dataset.tone = (figs[a.dataset.svc] && figs[a.dataset.svc].dataset.tone) || 'dark';
       menu.classList.add('is-lit');
     };
     var hide = function () { menu.classList.remove('is-lit'); [].forEach.call(list.children, function (li) { li.classList.remove('is-cur'); }); };

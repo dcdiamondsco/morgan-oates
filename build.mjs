@@ -90,7 +90,7 @@ ${robots}
 <meta property="og:url" content="${canon.replace(/\/$/, '')}">
 <meta property="og:locale" content="en_GB">
 ${og ? `<meta property="og:image" content="${og}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
-${dark ? '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">' : '<meta name="theme-color" content="#f1ede4">'}
+${dark ? '<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">' : '<meta name="theme-color" content="#f1f5ef">'}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f3d2f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%23f1ede4'%3EMO%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 ${GTM_HEAD}
@@ -116,7 +116,7 @@ ${body}
 <a class="whatsapp" href="https://wa.me/${site.phoneTel.replace(/\D/g, '')}" target="_blank" rel="noopener" aria-label="WhatsApp Dan on ${esc(site.phoneDisplay)}">
  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="whatsapp__bubble" d="M16 3A12 12 0 0 0 5.6 21L4 29l8.1-1.7A12 12 0 1 0 16 3Z"/><path class="whatsapp__phone" d="M11.1 9.2c.3-.7.7-.7 1-.7h.8c.2 0 .5.1.6.5l1.2 2.8c.1.3.1.6-.1.9l-1 1.2c-.2.2-.2.5-.1.8 1 2 2.7 3.6 4.8 4.5.3.1.5.1.7-.1l1.4-1.6c.2-.3.5-.3.8-.2l2.7 1.3c.4.2.5.4.5.7 0 .7-.3 2.1-1.3 2.8-.9.7-2.1 1.1-3.5.8-1.5-.3-3.6-1.1-6-3.2-2.8-2.5-4.5-5.5-4.8-7.2-.3-1.7.4-2.8 1-3.4.4-.4.9-.7 1.3-.7Z"/></svg>
 </a>
-${true ? `<footer class="footer footer--compact"><div class="wrap footer__row"><p class="fc-a">${esc(site.legalName)} · <span class="fc-long">Registered in England and Wales</span><span class="fc-short">Reg. England &amp; Wales</span> No. ${site.companyNumber} ·</p><p class="fc-b">${esc(site.address)} · <a href="${tel}">${site.phoneDisplay}</a></p><ul class="footer__legal"><li><a href="${href('privacy')}">Privacy</a></li><li><a href="${href('terms')}">Terms</a></li><li class="footer__apl"><img src="${asset('assets/photos/apl.png') + '?v=' + BUILD_V}" width="133" height="200" alt="Association of Professional Landscapers (APL)" loading="lazy" decoding="async"></li></ul></div></footer>` : `<footer class="footer">
+${true ? `<footer class="footer footer--compact"><div class="wrap footer__row"><p class="fc-a">${esc(site.legalName)} · <span class="fc-long">Registered in England and Wales</span><span class="fc-short">Reg. England &amp; Wales</span> No. ${site.companyNumber} ·</p><p class="fc-b">${esc(site.address)} · <a href="${mail}">${site.email}</a> · <a href="${tel}">${site.phoneDisplay}</a></p><ul class="footer__legal"><li><a href="${href('privacy')}">Privacy</a></li><li><a href="${href('terms')}">Terms</a></li><li class="footer__apl"><img src="${asset('assets/photos/apl.png') + '?v=' + BUILD_V}" width="133" height="200" alt="Association of Professional Landscapers (APL)" loading="lazy" decoding="async"></li></ul></div></footer>` : `<footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <img class="footer__logo" src="${asset('assets/photos/logo-659x239.png')}"${logoDims} height="40" alt="Morgan Oates" loading="lazy">
@@ -337,7 +337,7 @@ for (const s of Object.values(svc.pages)) {
   const rows = sp.services.map((s) => `<li class="sx__row"><a class="sx__a" href="${href(s.path)}" data-svc="${s.id}">
       <span class="sx__t">${esc(s.h)}</span><span class="sx__d">${esc(s.lede)}</span><span class="sx__arr" aria-hidden="true"></span>
       <span class="sx__thumb">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</span></a></li>`).join('');
-  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</figure>`).join('');
+  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}" data-tone="${s.tone || 'dark'}">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</figure>`).join('');
   add(o.path, layout({
     title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true,
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
