@@ -461,7 +461,8 @@
         "path": "london-garden-designers",
         "metaTitle": "Garden design in Cheltenham and the Cotswolds | Morgan Oates",
         "metaDescription": "Garden design in stages, from first site meeting and survey to concept, master plan and monitoring the build, by Morgan Oates.",
-        "tone": "light"
+        "tone": "dark",
+        "bg": "photos/gallery-03-lavender-border-1206x1280"
       },
       {
         "id": "landscaping",

@@ -337,7 +337,7 @@ for (const s of Object.values(svc.pages)) {
   const rows = sp.services.map((s) => `<li class="sx__row"><a class="sx__a" href="${href(s.path)}" data-svc="${s.id}">
       <span class="sx__t">${esc(s.h)}</span><span class="sx__d">${esc(s.lede)}</span><span class="sx__arr" aria-hidden="true"></span>
       <span class="sx__thumb">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</span></a></li>`).join('');
-  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}" data-tone="${s.tone || 'dark'}">${pic(s.images[0][0], { alt: '', sizes: '100vw' })}</figure>`).join('');
+  const floats = sp.services.map((s) => `<figure class="sx__fig" data-svc="${s.id}" data-tone="${s.tone || 'dark'}">${pic(s.bg || s.images[0][0], { alt: '', sizes: '100vw' })}</figure>`).join('');
   add(o.path, layout({
     title: o.metaTitle, desc: o.metaDescription, path: o.path, ogImage: null, compact: true,
     ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Services', url: `${site.canonicalOrigin}/${o.path}`, hasPart: sp.services.map((s) => ({ '@type': 'Service', name: s.h, description: s.lede, url: `${site.canonicalOrigin}/${s.path}`, provider: { '@type': 'LocalBusiness', name: site.name, url: site.canonicalOrigin } })) },
