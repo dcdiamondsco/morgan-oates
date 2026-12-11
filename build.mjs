@@ -462,7 +462,7 @@ function bgStage() {
 CUR = 'west-london-landscape-gardeners';
 add('west-london-landscape-gardeners', layout({
   title: 'The Team | Morgan Oates, garden designers and landscapers in Cheltenham and the Cotswolds', path: 'west-london-landscape-gardeners', dark: true, ogImage: team[0].image,
-  desc: 'Garden designers and landscapers in Cheltenham and the Cotswolds: garden design, dry stone walls, patios, driveways, ponds, water features, garden rooms, pergolas, outdoor kitchens, planting, lighting, irrigation and garden maintenance. Meet Dan, Ania and the team.',
+  desc: 'Garden designers and landscapers in Cheltenham and the Cotswolds: garden design, dry stone walls, patios, driveways, ponds, water features, garden rooms, pergolas, outdoor kitchens, planting, lighting, irrigation and garden maintenance. Meet Dan, Anna and the team.',
   body: bgStage() + `
 <div class="about">
  <section class="wrap about__in about__intro apanel" aria-labelledby="about-h">
