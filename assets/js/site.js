@@ -37,15 +37,6 @@
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { setOpen(false); btn.focus(); } });
   }
 
-  /* launch-hold: only Contact (and tel/mail/WhatsApp) links go anywhere */
-  d.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
-    var h = a.getAttribute('href');
-    if (/^(tel:|mailto:|https?:\/\/wa\.me)/.test(h) || /contact|west-london-landscape-gardeners|projects|oxfordshire|london/.test(h) || /^(\.\.\/|\.\/)*(index\.html)?$/.test(h) || h.charAt(0) === '#' || a.classList.contains('logo')) return;
-    e.preventDefault();
-  });
-
-
   /* gentle image reveals */
   var els = [].slice.call(d.querySelectorAll('.reveal'));
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -217,3 +208,4 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.
   document.addEventListener('click', function (e) { if (!li.contains(e.target)) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); a.focus(); } });
 })();
+
