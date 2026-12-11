@@ -70,8 +70,8 @@ const NAV = () => `
   </ul>
 </nav>`;
 
-function layout({ title, desc, path: p, body, ogImage, ld, dark = false, noindex = false, compact = false, bare = false }) {
-  CUR = p;
+function layout({ title, desc, path: p, body, ogImage, ld, dark = false, noindex = false, compact = false, bare = false, relativeFrom = p }) {
+  CUR = relativeFrom;
   const canon = `${site.canonicalOrigin}/${p}`;
   const robots = !LAUNCH || noindex ? '<meta name="robots" content="noindex, nofollow">' : '';
   const og = ogImage ? `${site.canonicalOrigin}/images/${ogImage}.jpg` : '';
@@ -556,8 +556,9 @@ add('terms', layout({
 }));
 
 // 404
+CUR = ''; // 404.html is written at the output root, so its relative links start there.
 add('404-page', layout({
-  title: 'Page not found | Morgan Oates', path: '404-page', desc: 'That page could not be found.', noindex: true,
+  title: 'Page not found | Morgan Oates', path: '404-page', relativeFrom: '', desc: 'That page could not be found.', noindex: true,
   body: `<section class="phead"><div class="wrap"><p class="kicker">404</p><h1>That page isn’t here</h1><p class="lede">It may have moved. These are good places to start.</p>
 <ul class="linklist"><li><a href="${href('projects')}">Gardens and projects</a></li><li><a href="${href(svc.overview.path)}">Services</a></li><li><a href="${href('blog')}">Journal</a></li><li><a href="${href('contact')}">Contact</a></li><li><a href="${href('')}">Home</a></li></ul></div></section>`
 }));
