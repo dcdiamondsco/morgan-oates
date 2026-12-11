@@ -349,8 +349,7 @@ for (const s of Object.values(svc.pages)) {
 </header>
 <section class="sx__menu"><div class="sx__bg" aria-hidden="true">${floats}</div>
 <nav class="wrap sx__index" aria-label="Our services"><ul class="sx__list">${rows}</ul></nav></section>
-</div>
-${cta()}${SCRIPT}`
+</div>${SCRIPT}`
   }));
   // one page per service
   sp.services.forEach((s, i) => {

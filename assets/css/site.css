@@ -2094,3 +2094,38 @@ html body .close:not(.close--plain){background:#1d3326!important;background-imag
 .sx__bg::after{z-index:3}
 .sx__menu[data-tone=light].is-lit .sx__row:not(.is-cur) .sx__t,.sx__menu[data-tone=light].is-lit .sx__row:not(.is-cur) .sx__d,.sx__menu[data-tone=light].is-lit .sx__row:not(.is-cur) .sx__arr{opacity:.58}
 .sx__menu.is-lit .sx__row:not(.is-cur) .sx__t,.sx__menu.is-lit .sx__row:not(.is-cur) .sx__d,.sx__menu.is-lit .sx__row:not(.is-cur) .sx__arr{opacity:.62}
+
+/* ===== Services overview: one fixed screen, no scrolling ===== */
+html:has(.sx),html:has(.sx) body{height:100%;overflow:hidden}
+html:has(.sx) body{display:flex;flex-direction:column;height:100dvh}
+html:has(.sx) .header{flex:none}
+html:has(.sx) main#main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+html:has(.sx) footer.footer--compact{flex:none;position:static;padding:.7rem 0}
+.sx{flex:1;min-height:0;display:flex;flex-direction:column}
+.sx__head{flex:none;padding-top:clamp(.6rem,2.4vh,1.6rem);padding-bottom:clamp(.6rem,2.4vh,1.6rem);gap:.4rem clamp(1rem,4vw,4rem);align-items:end}
+.sx__head .sx__k{display:none}
+.sx__h{font-size:clamp(1.9rem,min(4.6vw,7.4vh),4.2rem);line-height:1}
+.sx__intro{font-size:clamp(.82rem,1.9vh,1rem);line-height:1.5;margin:0;max-width:38em}
+.sx__menu{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.sx__index{flex:1;min-height:0;display:flex;flex-direction:column;padding-bottom:clamp(.5rem,1.6vh,1.2rem);padding-top:0}
+.sx__list{flex:1;min-height:0;display:flex;flex-direction:column}
+.sx__row{flex:1 1 0;min-height:0;display:flex}
+.sx__a{width:100%;padding:0;align-items:center}
+.sx__t{font-size:clamp(1.25rem,min(3vw,5.2vh),2.6rem)}
+.sx__d{font-size:clamp(.78rem,1.8vh,.98rem);line-height:1.45}
+.sx__thumb{display:none!important}
+@media (max-width:899px){
+  .sx__head{grid-template-columns:1fr;gap:.3rem}
+  .sx__intro{display:none}
+  .sx__a{grid-template-columns:minmax(0,1fr) 2.2rem}
+  .sx__d{display:none}
+  .sx__t{grid-column:1;grid-row:1}.sx__arr{grid-column:2;grid-row:1;width:1.8rem}
+  .sx__h{font-size:clamp(1.8rem,8vw,2.6rem)}
+}
+@media (max-height:520px){html:has(.sx),html:has(.sx) body{overflow:auto;height:auto}html:has(.sx) body{display:block}.sx__row{min-height:3.4rem}}
+/* photo fills the whole screen area under the header, heading included */
+.sx{position:relative;isolation:isolate;overflow:hidden}
+.sx__menu{position:static;overflow:visible}
+.sx__head{position:relative;z-index:2}
+.sx:has(.sx__menu.is-lit) .sx__h,.sx:has(.sx__menu.is-lit) .sx__h em,.sx:has(.sx__menu.is-lit) .sx__intro{color:#f1f5ef;transition:color .6s ease;text-shadow:0 1px 14px rgba(8,16,11,.55)}
+.sx:has(.sx__menu.is-lit) .sx__h em{color:#bfe0c9}
