@@ -9,3 +9,5 @@
 /services              /london-landscape-gardening        301
 /gardens               /projects                          301
 /projects/*  /projects  301
+# Old blog tag pages have no equivalent; send them to the journal
+/blog/tag:*            /blog                              301

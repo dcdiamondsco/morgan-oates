@@ -2129,3 +2129,22 @@ html:has(.sx) footer.footer--compact{flex:none;position:static;padding:.7rem 0}
 .sx__head{position:relative;z-index:2}
 .sx:has(.sx__menu.is-lit) .sx__h,.sx:has(.sx__menu.is-lit) .sx__h em,.sx:has(.sx__menu.is-lit) .sx__intro{color:#f1f5ef;transition:color .6s ease;text-shadow:0 1px 14px rgba(8,16,11,.55)}
 .sx:has(.sx__menu.is-lit) .sx__h em{color:#bfe0c9}
+/* Journal: evergreen, grouped by topic, season labels instead of dates */
+.jgroups{padding-bottom:clamp(3rem,6vw,5rem)}
+.jg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1rem clamp(2rem,5vw,5rem);margin-bottom:clamp(2.5rem,5vw,4rem)}
+.jg__h{font-size:clamp(1.1rem,1.6vw,1.3rem);margin:1.3rem 0 0;font-weight:500}
+.jg .jl{margin:0}
+.jl__s{font:600 .75rem/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:.4rem}
+.jl__i h3{font-size:clamp(1.3rem,2.2vw,1.7rem);margin:0 0 .25rem;font-weight:400}.jl__i h3 a{text-decoration:none;color:var(--ink)}.jl__i h3 a:hover{color:var(--clay)}
+.jg .jl__i{grid-template-columns:8rem 1fr}
+@media (max-width:860px){.jg{grid-template-columns:1fr}.jg__h{margin-top:0}}
+@media (max-width:640px){.jg .jl__i{grid-template-columns:1fr;gap:.3rem}}
+.art__body h2{font-size:clamp(1.35rem,2.2vw,1.65rem);margin:2.2rem 0 .6rem}
+.art__body > p:first-child{margin-top:0}
+.art__aside a{color:var(--ink)}
+.art__mh{font:600 .75rem/1.6 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:2rem 0 .6rem}
+.art__more{list-style:none;margin:0;padding:0}.art__more li{padding:.45rem 0;border-bottom:1px solid var(--rule)}.art__more a{text-decoration:none;font:400 1.05rem/1.4 var(--serif)}.art__more a:hover{color:var(--clay)}
+@media (max-width:860px){.art__aside{order:0}}
+/* Mobile: let the footer address line wrap so the page never scrolls sideways */
+@media (max-width:640px){.footer .fc-b{white-space:normal!important;overflow-wrap:anywhere}}
+.cfile{position:relative}.cfile__in{left:0;top:0}

@@ -1,55 +1,286 @@
 [
- {"slug":"bbc-gardeners-world-live","title":"BBC Gardeners’ World Live","date":"2019-04-03","review":"Event news from 2019.",
-  "excerpt":"Morgan Oates was selected as one of five APL Avenue Show Gardens at BBC Gardeners’ World Live 2019.",
-  "body":["Morgan Oates was selected as one of five APL Avenue Show Gardens at BBC Gardeners’ World Live 2019 in Birmingham. Entrants were asked to design a space inspired by other countries and cultures.","Designer Ania Pawlowska set out to create a retreat where clients could leave work and daily worries behind. Drawing on Moroccan culture, she designed a sensory garden built around sound, scent, views and texture.","A central island resembles a wild meadow, with a bench among fragrant, pollinator-friendly flowers in calming colours. A shallow pool of clear blue water surrounds it, so visitors can cool their feet after a long, hot day, and patterned Moroccan-style tiles make a dry path around the water.","Tall, flowing grasses line the borders for year-round interest and a gentle sound in the wind. A large sculpture behind the bench is the focal point, framed by star jasmine and an ornamental cherry. Off-white fencing keeps the garden bright through the year, and a decked area at the entrance, with a bistro set, looks across the whole garden."],
-  "related":"oasis-of-peace"},
- {"slug":"christmas-decorations","title":"Christmas Decorations","date":"2018-12-10","review":"Seasonal; traditions described as the original author wrote them.",
-  "excerpt":"Where the Christmas decoration tradition came from, and a traditional palette of green, red and holly.",
-  "body":["Christmas decorations began as a way of marking the birth of Jesus, with homes dressed in red and green on Christmas Eve. Today people decorate much earlier, use a wider range of colours and often choose longer-lasting artificial materials.","For a traditional look the article suggests green, for the continuity of life; red, recalling Jesus’s blood at the Crucifixion; and holly, whose spiky leaves stand for the crown of thorns and whose red berries stand for drops of blood.","By tradition, decorations went up on 24 December and came down before 5 January, since leaving them longer was said to bring bad luck."]},
- {"slug":"japanese-gardens","title":"Japanese Gardens","date":"2018-10-17","review":"General background; the history is the original author’s summary and has not been fact-checked.",
-  "excerpt":"What most Japanese gardens share: rock, water, evergreens, maples and the idea of nature in miniature.",
-  "body":["Japanese gardens reflect a deep love of landscape. Their designs draw on the country’s native greenery and on older Chinese garden traditions, while staying close to everyday life. The earliest records date from the Suiko period (552–645), and eight distinct styles are now recognised.","Most share a handful of features: natural rock and stone paving, some of it practical, such as a basin for washing; ponds with jets or fountains; islands, cascades, bridges and hills; and plenty of greenery.","Evergreens dominate and pine is the most prized, standing for longevity. Maples are the favourite deciduous tree, alongside cherry, magnolia, camellia, wisteria and hydrangea, with irises, lilies, asters and anemones beneath.","A central principle is nature in miniature: trees and shrubs are pruned with great care so that they look natural and picturesque, as they would in the wild."],
-  "related":"japanese-garden"},
- {"slug":"choosing-a-garden-designer","title":"Choosing a Garden Designer","date":"2018-04-26","review":"Opinion piece. The author promised a follow-up on later design stages that was never published.",
-  "excerpt":"Why it is hard to find the right designer, and what the first site meeting should cover.",
-  "body":["It is not easy to find the right garden designer, because many courses and diplomas allow people to use the title. A good designer needs wide knowledge: garden and architectural history, horticulture, climate and geography, topography and geology, art and garden styles, safety, construction and legal restrictions. Formal training matters, but hands-on experience matters more.","The article argues that a local designer is generally more dependable than one working from another country, because local plants, soils and weather vary so much.","Garden design is a staged process. Its core task is organising space into outdoor rooms for recreation, dining or play, which, being made of plants, change with the seasons.","The designer should visit the site and meet you in person. The first meeting should cover:","LIST:Your brief and the place: how you want to use the garden, children or pets, and the style and colours of the house.|The space: entrances, boundaries, neighbours and features such as large trees, water points and windows, ideally in a rough sketch.|What lies beyond the garden, which helps decide what to hide or reveal, plus orientation, so you know where sun and shade fall, and topography: a sunken garden collects more water.|Wind, which can limit use and may call for trees chosen as windbreaks.|Borders and fences: height and material rules, and whether a fence should open a view or give security.|Drainage and irrigation, what exists and what is needed, and whether plant choice can manage water instead.|Slopes, which should be mapped and can be used to add interest.|Utilities: water, gas, electricity and sewage, which need access and should not lie under hard surfaces or large shrubs.|Soil: structure and pH decide what will thrive, and existing plants offer clues. Camellias struggle in heavy clay, for example, viburnums prefer alkaline soil, and conifers acidify soil, which suits rhododendrons but also encourages horsetail."],
-  "related":"london-garden-designers"},
- {"slug":"whats-wrong-with-my-plants-part-2","title":"What’s Wrong with my Plants? Part 2","date":"2018-01-09","review":"Technical advice, including a spray concentration. Needs horticultural review before being treated as current guidance.",
-  "excerpt":"Spotting magnesium, calcium and iron shortages in garden plants.",
-  "body":["Part two of a guide to reading plant nutrient problems, covering magnesium, lime (calcium) and iron.","Magnesium is part of chlorophyll and supports many enzymes. When it is short, lower leaves dry out, leaves lighten and their edges curl upward. Over time the edges turn red or brown while the veins stay green.","Calcium plays a basic role in soil pH. A shortage is often linked to too much magnesium or potassium, or to high soil acidity. Young leaves may change shape and curl at the edges, veins may turn light brown, roots weaken and fruit can develop dry spots.","Iron deficiency shows quickly in rhododendron, grapevine, hydrangea, box and surfinia. It usually follows poor air-water balance, low oxygen or too much lime (pH above 7.5), and the upper leaves turn yellowish-white with green veins.","It is hard to correct fully. The article recommends adjusting soil pH and watering with soft, lime-free water, which also loosens compacted soil. It says an iron chelate foliar spray at 0.1–0.2% can restore colour within about ten days."],
-  "related":"whats-wrong-with-my-plants"},
- {"slug":"whats-wrong-with-my-plants","title":"What’s Wrong with my Plants? Part 1","date":"2017-09-15","review":"Technical advice. Needs horticultural review before being treated as current guidance.",
-  "excerpt":"Reading nitrogen, potassium and phosphorus shortages and excesses in garden plants.",
-  "body":["Six elements matter most for healthy growth: nitrogen, potassium, phosphorus, magnesium, calcium and iron. Part one covers the first three.","Nitrogen builds the green parts of a plant and matters most in the growing season. Too little brings slow, weak growth, yellowing and browning leaves, and stems that turn woody early. Too much gives oversized plants with dark, dense foliage, late flowers, and greater vulnerability to cold and fungal disease.","Potassium regulates water balance in plant cells and supports drought tolerance, disease resistance and frost hardiness. A shortage causes weak growth, late and pale flowers, yellow edges on older leaves that later brown and curl, a bluish-green tint, wilting and poor branching. An excess usually means salty soil, which makes plants wilt and dry out.","Phosphorus is vital for flowering and seed. A shortage means late, poor flowering, weak fruiting and bluish-green leaves with purple spots, and lower leaves may turn orange."],
-  "related":"whats-wrong-with-my-plants-part-2"},
- {"slug":"slugs-and-snails","title":"Slugs and Snails: the Gardener’s Nightmare","date":"2017-05-23","review":"Mentions slug pellets and a nematode product. Product advice has not been reviewed since 2017.",
-  "excerpt":"Why prevention beats cure, and which plants slugs love, dislike or ignore.",
-  "body":["Left unchecked, these small, inconspicuous creatures can ruin a garden. The article mentions slug pellets and nematode treatment, but its main advice is to make the garden less attractive to them: prevention is better than cure.","Slugs eat voraciously and have favourites, including tagetes, salvia, calendula, sunflowers, stock, mint, campanula, lupins, delphiniums, chrysanthemums, hostas and violas.","To protect those, the article suggests planting lavender, allium, santolina, alchemilla, aquilegia, astilbe, pulmonaria, heuchera, hellebores or vinca around them, since slugs and snails dislike being near these.","A third group is described as slug-and-snail safe, neither repelling nor attracting them: dianthus, peony, gypsophila, phlox, saxifrage, euphorbia, geranium and ferns."]},
- {"slug":"go-organic-how-to-protect-your-garden-from-insects","title":"Go Organic","date":"2017-03-06","review":"Pest-control and feeding advice from 2017; not reviewed since.",
-  "excerpt":"Early-spring habits that keep insects in check without harsh chemicals.",
-  "body":["Prevention works better than fighting insects later, so start in early spring while the beds are being prepared. Acting early can keep a garden healthy without harsh chemicals, which protects people, children and pets.","The article recommends gentle methods. Nematodes, microscopic organisms added to the soil regularly, help control slugs, ants, leatherjackets, vine weevils and chafer grubs. Companion planting is another: onions grown alongside carrots can deter the insects that attack carrots.","For weeds, check your soil type. Gardens with many conifers, azaleas and camellias often struggle with weeds that like acid soil, and liming each year can noticeably reduce some of them, horsetail among them.","Healthy plants resist disease better, so feeding matters. Natural options include seaweed for all plant types, iron to thicken and green lawns, and manure or potash for vegetables."]},
- {"slug":"the-perfect-christmas-tree","title":"The Perfect Christmas Tree","date":"2016-12-10","review":"Seasonal. The ordering and delivery service mentioned in the original needs confirming before it is offered again.",
-  "excerpt":"A few useful tips for choosing and keeping a Christmas tree.",
-  "body":["Choose a spot away from heating, which helps the tree stay fresh longer. Measure the route into the house, including doors, hallways and stairs, so the tree fits through. Then decide what you want: whether it sheds needles, its colour, and whether it is full or slim.","When buying, pick a freshly cut tree, since one cut just before purchase lasts longer. Choose a stand with a water reservoir and keep it topped up, which also extends the tree’s life."]},
- {"slug":"late-autumn-gardening-tips","title":"Late Autumn Gardening Tips","date":"2016-11-16","review":"Seasonal tips from 2016; broadly timeless, but not reviewed since.",
-  "excerpt":"Lifting and storing tender perennials so they flower bigger next spring.",
-  "body":["Preparing the garden for winter is worthwhile. Lifting some perennials and storing them over winter can mean bigger, brighter flowers the following spring.","To lift plants: cut them down shortly after the first frost; lift carefully with a fork to protect the roots; shake off excess soil and let them dry; pack roots or tubers in open wooden trays with nearly dry potting compost or sand; store the trays somewhere dry, cool and frost-free, such as a greenhouse or shed; and check regularly for rot, removing anything unhealthy.","Chrysanthemum roots may need a heated greenhouse and watering in mid to late winter to restart growth. Dahlia tubers should stay cool and dry all winter.","Suitable plants for lifting include dahlias, cannas, tuberous begonias, gladioli, pelargoniums and chrysanthemums. For large, sensitive plants that cannot be lifted, such as artichokes and agapanthus, cover the bed with a thick mulch before winter."]},
- {"slug":"buxus-disease","title":"Buxus Diseases","date":"2016-11-14","review":"Written before box tree moth became widespread and names no products. Needs specialist review before being treated as current guidance.",
-  "excerpt":"Box is a favourite in English gardens, but it is prone to several diseases and pests.",
-  "body":["Box (Buxus) is popular in English gardens but vulnerable to fungal diseases, pests and mites. Warm, wet weather encourages fungal problems.","Buxus blight shows as black leaf spots around April and May, with leaves dropping and the disease spreading to young twigs. Volutella blight turns leaves brown but leaves them attached, with pale pink fungus underneath, and often follows pruning or frost damage. Less common root diseases include buxus rust and several root rots.","Pests include box tree caterpillars, bright green and quick to strip leaves; buxus sucker, whose larvae curl shoots into spoon shapes; spider mite, which leaves silver stripes on older leaves; gall mite; mussel scale on old twigs; and leaf-mining gall midge.","The original advice is to treat each with a suitable targeted product at the right time of year and to prevent problems by keeping plants well fed and maintained, because weak plants are more prone to disease."]},
- {"slug":"making-good-use-of-fallen-leaves","title":"Making Good Use of Fallen Leaves","date":"2014-10-20","review":"Timeless seasonal advice from 2014.",
-  "excerpt":"Rake leaves onto beds and borders, or make leaf mould, a good soil improver.",
-  "body":["Raking fallen leaves off lawns and onto beds and borders lets them break down into leaf mould, a nutrient-rich soil conditioner. Left on grass or beds, leaves block light and air, can attract slugs and snails, and encourage fungal disease.","Excess leaves can be composted, but keep leaf mould separate from a mixed compost heap, because layering leaves with other material makes a soggy mass that breaks down badly.","The most effective method is a small wire-netting enclosure, with layers of leaves about four inches deep separated by light covers of soil. It takes roughly a year, compared with six to eight months for a conventional heap."]},
- {"slug":"soil-management","title":"Managing Soil Condition with Garden Lime","date":"2014-10-30","review":"Advice on lime application from 2014; check against current guidance before relying on it.",
-  "excerpt":"Garden lime reduces the acidity found in some soils.",
-  "body":["Garden lime counteracts acid soil, helping plants take up nutrients and adding calcium. Soil pH runs from 0 to 14, with 7 neutral. Most soils fall between 4 and 9, and about 6 to 7 is ideal. If a soil reads around 5.5, lime can be added to raise it, and inexpensive test kits from garden centres give a reasonable estimate.","Lime can go on at any time of year, but autumn, before winter and the first frosts, gives the best results. Neutral soils generally need it every third year, while very acid soils may need it annually.","Use lime only where there is a clear need and never exceed the recommended rate. Spread it evenly, keep it off leaves and stems, and keep it away from lime-hating plants such as rhododendrons, azaleas, camellias and heather. The original refers readers to the RHS website for more."]},
- {"slug":"mulching","title":"Mulching","date":"2014-09-09","review":"Timeless seasonal advice from 2014.",
-  "excerpt":"Why a layer of leaf mould, bark, compost or manure is one of the most valuable things you can do.",
-  "body":["Mulch is a protective layer spread over the soil above plant and shrub roots, using materials such as leaf mould, bark, garden compost or well-rotted manure. It is among the easiest and most valuable garden practices.","It slows moisture loss in hot weather, so plants need watering less often. Well-composted materials also enrich the soil: as they break down they add organic matter that loosens the soil, supports roots, helps water soak in and stay available, and feeds earthworms. A thick, complete layer can stop weed seedlings emerging, prevent erosion, cushion soil from heavy rain, even out soil temperature and give the garden a polished look.","Applied in late autumn, mulch helps keep soil temperatures steadier. For winter protection, loose materials such as straw, hay or pine boughs insulate without packing down, and reduce repeated freezing and thawing."]},
- {"slug":"planting-spring-bulbs","title":"Planting Spring Flowering Bulbs","date":"2014-09-05","review":"Timeless seasonal advice from 2014.",
-  "excerpt":"Plant between September and December, before the first frost, for a colourful spring.",
-  "body":["Planting spring bulbs between September and December, before the first winter frost, gives a colourful spring. Good choices include daffodils, tulips, crocuses, hyacinths, lily of the valley, bluebells, puschkinia and fritillarias.","Bulbs are easy and need only well-drained soil and some sunshine. As a rule, plant each at two to three times its own height, about two bulb-widths apart, pointed end up. Refill the hole, break up large clumps and firm the soil gently.","In pots, choose a container to suit the bulbs, cover a large drainage hole with a crock, and fill with general-purpose compost mixed with a handful of horticultural grit. Potted bulbs need more attention: keep the compost moist, wrap pots against hard frost and cover with chicken wire to stop animals digging them up."]},
- {"slug":"autumn-lawn-care","title":"Autumn Lawn Care","date":"2014-09-08","review":"Seasonal advice from 2014; no products named.",
-  "excerpt":"Help a lawn recover from summer and prepare for winter: leaves, aeration, feeding and reseeding.",
-  "body":["Autumn is a good time to help a lawn recover from summer heat and drought and prepare it for winter.","Clear fallen leaves from the grass at least weekly through autumn, with a rake or blower; left in place they form a damp, rotting layer that harms the grass. Summer foot traffic compacts soil, so aerate with a garden fork, making holes in the top few inches so rain and air reach the roots.","After the last summer mowing, feed with an autumn fertiliser of balanced nutrients and slow-release nitrogen, following the product’s directions.","Reseed bare patches in autumn: prick the surface with a fork, rake to a level seedbed, scatter seed evenly, cover with a thin layer of compost, firm with the back of a spade and water regularly."]}
+  {
+    "slug": "choosing-a-garden-designer",
+    "title": "Choosing a Garden Designer",
+    "topic": "Design",
+    "season": "All year",
+    "excerpt": "What a good garden designer should know, and what the first site visit ought to cover.",
+    "body": [
+      "Anyone can call themselves a garden designer. Short courses and certificates are easy to come by, so the title on its own tells you very little. A good designer draws on a wide range of knowledge: garden and architectural history, horticulture, climate, topography and geology, art and garden styles, construction, safety and the planning rules that apply to your property. Training matters, but there is no substitute for years of hands-on experience.",
+      "Local knowledge matters too. A designer who knows the area understands which plants thrive in its soils and weather, and which will struggle.",
+      "H:Gardens are outdoor rooms",
+      "Designing a garden is a process that moves in stages, and at its heart is the organisation of space. A garden is a series of outdoor rooms, each with a purpose: somewhere to relax, to eat, to play. Unlike the rooms inside your house, these are made of living things, so they change through the seasons and mature over the years.",
+      "H:What the first visit should cover",
+      "A designer should always see the garden and meet you in person. At that first meeting, expect to talk through:",
+      "LIST:Your brief: how you want to use the garden, what you would like to keep, whether children or pets will use it, and the style and colours of the house.|The space itself: entrances, boundaries, neighbours and features such as mature trees, outside taps and the views from your windows, ideally captured in a rough sketch.|The view beyond the garden, which helps decide what to frame and what to screen.|Orientation, so you know where sun and shade fall through the day.|The lie of the land: a sunken garden, for example, will collect more water.|Wind, which can make parts of a garden uncomfortable and may call for trees or hedges as shelter.|Boundaries and fences: any rules on height or materials, and whether each boundary should open a view or give privacy.|Drainage and irrigation: what is already there, what is needed, and whether the right planting can do some of the work.|Changes in level, which add interest and are sometimes worth creating where none exist.|Services: water, gas, electricity and drainage runs, which need to stay accessible and should not sit under paving or large shrubs.|Soil: its structure and pH decide what will thrive, and the plants already growing offer useful clues.",
+      "If you are thinking about a new garden, we are always happy to come and walk it with you."
+    ],
+    "related": "london-garden-designers"
+  },
+  {
+    "slug": "bbc-gardeners-world-live",
+    "title": "Our Show Garden at BBC Gardeners’ World Live",
+    "topic": "Studio",
+    "season": "Summer",
+    "excerpt": "A sensory garden inspired by Morocco, designed by Ania Pawlowska for the APL Avenue at BBC Gardeners’ World Live.",
+    "body": [
+      "Morgan Oates was selected as one of five APL Avenue Show Gardens at BBC Gardeners’ World Live in Birmingham. Each designer was asked to create a space inspired by another country and culture.",
+      "Our designer, Ania Pawlowska, set out to make a retreat: somewhere to leave work and everyday worries at the gate. Drawing on Moroccan culture, she designed a sensory garden in which sound, scent, texture and views all play their part.",
+      "H:The design",
+      "At the centre sits an island planted like a wild meadow, with a bench set among flowers chosen for their fragrance, their calming colours and their value to bees and butterflies. Around it runs a shallow pool of clear blue water, which looks and sounds restful and invites you to cool your feet at the end of a hot day. Patterned Moroccan-style tiles make a dry path around the water.",
+      "Tall, flowing grasses fill the borders, giving year-round interest and a soft sound as they move in the wind. Behind the bench, a large sculpture forms the focal point, framed by star jasmine (Trachelospermum jasminoides) and an ornamental cherry that comes into its own as the garden wakes in early spring. Off-white fencing keeps the space bright through every season.",
+      "At the entrance, a decked terrace with a bistro table gives an everyday place for morning coffee or an evening meal, with a view across the whole garden."
+    ],
+    "related": "oasis-of-peace"
+  },
+  {
+    "slug": "japanese-gardens",
+    "title": "Japanese Gardens",
+    "topic": "Design",
+    "season": "All year",
+    "excerpt": "The styles of Japanese garden, and what they share: rock, water, evergreens and nature in miniature.",
+    "body": [
+      "Japan has a long tradition of reverence for nature and landscape, and its gardens are designed as peaceful, contemplative places. They draw on the country’s native greenery and on older Chinese garden traditions, yet remain closely tied to everyday life. The earliest records of Japanese gardens go back more than fourteen centuries, and over time several distinct styles emerged.",
+      "H:The main styles",
+      "LIST:Pond gardens (rin sen): the oldest form, built around a lotus pond with an island, set in natural woodland around a temple.|Hill gardens (tsukiyama): man-made hills, usually with a pond or stream, natural rock and stone paths.|Flat gardens (hira-niwa): no water or hills, just rock, trees and a few paths.|Tea gardens (chaniwa): designed around the tea ceremony, with an outer waiting garden leading through a gate to the tea house.|Stroll gardens: larger gardens with several buildings tied together by paths, ponds and water.",
+      "H:What they share",
+      "Whatever the style, the same elements recur: natural rock and stepping stones, stones with a use as well as a beauty (such as a basin for washing), ponds and streams, islands, cascades, bridges and hills, all clothed in greenery.",
+      "Evergreens dominate, and pine is the most prized, a symbol of long life. Fir, thuja, box, holly, privet and oak are also common. For seasonal colour, maples are the favourite, alongside cherry, magnolia, camellia, wisteria, tree peony, hydrangea, rhododendron, jasmine, kerria and daphne. Beneath them grow irises, lilies, asters, narcissi, peonies and anemones.",
+      "Above all, a Japanese garden is nature in miniature. Trees and shrubs are pruned with great care so that they look natural and characterful, just as they would in the wild."
+    ],
+    "related": "japanese-garden"
+  },
+  {
+    "slug": "the-perfect-christmas-tree",
+    "title": "Choosing the Perfect Christmas Tree",
+    "topic": "Seasonal",
+    "season": "Winter",
+    "excerpt": "Where to put it, what to look for and how to keep it fresh through the festive season.",
+    "body": [
+      "A real tree brings the scent of the forest indoors. A little planning before you buy makes all the difference to how it looks and how long it lasts.",
+      "H:Choose the spot first",
+      "Find a place well away from radiators, fires and other heat sources, which dry a tree out quickly. Then measure the route in: front door, hallway, stairs and any tight corners. It is easy to fall for a tree that will not fit through the door.",
+      "H:Decide what you want",
+      "Think about whether you want a tree that holds its needles well, the colour (deep green or blue-grey), and the shape: full and bushy, or slim for a smaller room.",
+      "H:Buy fresh and keep it watered",
+      "Look for a freshly cut tree. One cut shortly before it comes home will stay fresher for much longer. Choose a stand with a water reservoir, cut a thin slice off the base of the trunk before you put the tree in, and keep the reservoir topped up every day.",
+      "However you dress it, we wish you a very happy Christmas."
+    ],
+    "related": null
+  },
+  {
+    "slug": "christmas-decorations",
+    "title": "Traditional Christmas Decorations",
+    "topic": "Seasonal",
+    "season": "Winter",
+    "excerpt": "Where our Christmas decorating traditions come from, and the meaning behind evergreens, red and holly.",
+    "body": [
+      "Have you ever wondered where our Christmas decorating traditions began?",
+      "Homes were once dressed in red and green on Christmas Eve to celebrate the birth of Jesus. Today many of us like to enjoy the festive spirit for longer, so decorations go up earlier and come in a far wider range of colours and materials.",
+      "H:The traditional palette",
+      "If you would like a classic look, the traditional choices each carry a meaning:",
+      "LIST:Evergreens, for the continuity of life through winter.|Red, recalling the blood of Christ.|Holly, whose spiky leaves stand for the crown of thorns and whose red berries for drops of blood.",
+      "H:When to put them up",
+      "By tradition, decorations went up on Christmas Eve and came down before Twelfth Night on 5 January. Leaving them up any longer was said to bring bad luck.",
+      "Fresh greenery from the garden, such as holly, ivy, fir and bay, makes beautiful wreaths and garlands, whether you follow tradition or prefer something more contemporary."
+    ],
+    "related": null
+  },
+  {
+    "slug": "planting-spring-bulbs",
+    "title": "Planting Spring Flowering Bulbs",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "Plant from September to December, before the hard frosts, for a garden full of colour in spring.",
+    "body": [
+      "Bulbs planted between September and December, before the first hard frost, reward you with colour just as the garden wakes. Daffodils, tulips, crocuses, hyacinths, lily of the valley, bluebells, puschkinia and fritillaries can all go in now. Tulips are best left until November, when the cooler soil helps prevent disease.",
+      "H:In the ground",
+      "Bulbs are among the easiest plants to grow, needing only well-drained soil and some sun.",
+      "LIST:Plant each bulb at two to three times its own depth.|Space them about two bulb-widths apart.|Set them pointed end up.|Replace the soil, breaking up large clumps, and firm it gently around the bulbs.",
+      "H:In pots",
+      "LIST:Choose a container that suits the bulbs and has drainage holes; cover a large hole with a piece of broken pot.|Use a general-purpose compost mixed with a handful of horticultural grit for drainage.|Water after planting and keep the compost just moist.|Raise pots on feet over winter and wrap them in a hard frost.|Cover with chicken wire to stop squirrels and other animals digging the bulbs up."
+    ],
+    "related": null
+  },
+  {
+    "slug": "autumn-lawn-care",
+    "title": "Autumn Lawn Care",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "Help your lawn recover from summer and prepare for winter: leaves, aeration, feeding and repairs.",
+    "body": [
+      "Autumn is the moment to give your lawn some care, helping it recover from summer heat and wear and preparing it for the colder months ahead.",
+      "H:Clear the leaves",
+      "Remove fallen leaves at least once a week. Left in place, they form a damp, rotting blanket that starves the grass of light and air. A rake or blower will do the job, and the leaves themselves make excellent leaf mould.",
+      "H:Let it breathe",
+      "Summer use compacts the soil. Push a garden fork into the lawn every few inches, to a depth of a few inches, so rain and air can reach the roots instead of running off the surface.",
+      "H:Feed for winter",
+      "An autumn lawn feed, lower in nitrogen and richer in potassium, strengthens the grass for winter. Apply it according to the directions on the pack.",
+      "H:Repair bare patches",
+      "Drought, heavy use or a mower set too low can all leave bare patches, and autumn is the best time to reseed them:",
+      "LIST:Prick the surface with a garden fork.|Rake to a fine, level seedbed.|Scatter grass seed evenly and cover with a thin layer of compost.|Firm gently with the back of a rake or spade.|Keep the patch watered until the new grass is established."
+    ],
+    "related": null
+  },
+  {
+    "slug": "making-good-use-of-fallen-leaves",
+    "title": "Making Good Use of Fallen Leaves",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "Turn autumn leaves into leaf mould, one of the best soil improvers there is.",
+    "body": [
+      "Fallen leaves are a resource, not a nuisance. Raked off the lawn and onto beds and borders, they slowly break down into leaf mould, a rich, crumbly conditioner that improves any soil.",
+      "Leaves left lying on grass block light and air, and the damp layer beneath encourages slugs, snails and fungal disease.",
+      "H:Making leaf mould",
+      "Keep leaves separate from your main compost heap. Mixed in with other material they form a soggy mass that rots down poorly, and dry leaves break down more slowly than green waste in any case.",
+      "The simplest method is a small enclosure of wire netting held up by four stakes. Add leaves in layers about four inches deep, each with a light scattering of soil, and keep the heap damp. After about a year you will have leaf mould ready to use as a mulch; leave it a second year for a fine potting material."
+    ],
+    "related": null
+  },
+  {
+    "slug": "mulching",
+    "title": "Mulching",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "Why a layer of leaf mould, bark, compost or manure is one of the most valuable things you can give a garden.",
+    "body": [
+      "Mulch is a layer of material spread over the soil around plants: leaf mould, bark, garden compost or well-rotted manure. It is one of the simplest jobs in the garden, and one of the most beneficial. Autumn and late winter, when the soil is moist, are ideal times to apply it.",
+      "H:What it does",
+      "LIST:Holds moisture in the soil through dry spells, so you water less.|Feeds the soil: as organic mulch breaks down it loosens the structure, helps roots grow, helps water soak in and stay available, and encourages earthworms.|Smothers weed seedlings when laid thickly enough.|Protects the soil from erosion and heavy rain.|Evens out soil temperature.|Gives beds and borders a neat, finished look.",
+      "H:Mulching for winter",
+      "A layer applied in late autumn helps steady soil temperatures through the cold months. To protect tender plants, use loose, airy material such as straw or conifer branches, which insulates without compacting and reduces the damage caused by repeated freezing and thawing.",
+      "For the best results, apply mulch about five centimetres deep onto moist, weed-free soil, and keep it clear of plant stems."
+    ],
+    "related": null
+  },
+  {
+    "slug": "late-autumn-gardening-tips",
+    "title": "Lifting Tender Plants for Winter",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "Lift and store tender perennials in late autumn for bigger, brighter flowers next year.",
+    "body": [
+      "Late autumn is the time to prepare the garden for winter. Lifting tender perennials and storing them under cover protects them from frost and can mean bigger, brighter flowers the following year.",
+      "Dahlias, cannas, tuberous begonias, gladioli, pelargoniums and chrysanthemums all respond well.",
+      "H:Lifting step by step",
+      "LIST:Cut the plants down after the first frost has blackened the foliage.|Lift carefully with a fork, taking care not to damage roots or tubers.|Shake off the excess soil and let them dry.|Pack them into open trays of barely damp compost or sand.|Store somewhere cool, dry and frost-free, such as a shed or greenhouse.|Check regularly and remove anything showing signs of rot.",
+      "Chrysanthemum roots can be started into growth in late winter in a heated greenhouse with a little water. Dahlia tubers should be kept cool and dry right through until spring.",
+      "Large plants that cannot be lifted, such as globe artichokes and agapanthus, benefit from a thick mulch over their crowns before the cold sets in."
+    ],
+    "related": null
+  },
+  {
+    "slug": "soil-management",
+    "title": "Managing Soil Condition with Garden Lime",
+    "topic": "Garden care",
+    "season": "Autumn",
+    "excerpt": "When acid soil needs lime, how to test it and how to apply it safely.",
+    "body": [
+      "Plants cannot take up the nutrients they need when soil is too acidic. Garden lime reduces acidity and is also a useful source of calcium.",
+      "H:Know your pH",
+      "Soil pH runs from 0 (very acid) to 14 (very alkaline), with 7 neutral. Most garden soils fall between 4 and 9, and a pH of 6 to 7 suits most plants. Inexpensive test kits from garden centres give a good indication. If your soil reads around 5.5 or below, lime may help.",
+      "H:When to apply it",
+      "Lime can go on at any time of year, but autumn and early winter give the best results. Soils that are only slightly acid may need it every few years; very acid soils, more often. Test again before each application.",
+      "H:Use it with care",
+      "LIST:Only lime where a test shows a clear need, and never exceed the rate on the pack.|Spread it evenly and keep it off leaves and stems.|Keep it well away from lime-hating plants such as rhododendrons, azaleas, camellias and heathers.|Do not apply it at the same time as manure; leave a few weeks between the two.",
+      "The RHS website has further guidance on soil testing and liming."
+    ],
+    "related": null
+  },
+  {
+    "slug": "buxus-disease",
+    "title": "Box Blight and Other Buxus Problems",
+    "topic": "Plant health",
+    "season": "Spring",
+    "excerpt": "Box is a favourite in English gardens, but it is prone to several diseases and pests. Here is what to look for.",
+    "body": [
+      "Box (Buxus) is one of the most loved plants in English gardens, beautiful clipped into balls, cones and low hedges. Unfortunately it is not trouble-free, and warm, wet weather in particular helps fungal problems take hold.",
+      "H:Fungal diseases",
+      "Box blight shows as dark brown or black spots on the leaves, usually in warm, humid spells. Affected leaves fall quickly and dark streaks appear on young stems. Good airflow helps, as does clipping in dry weather and gently shaking water off plants in the morning.",
+      "Volutella blight turns leaves and shoots brown but leaves them attached, with pale pink spores on the undersides. It often follows clipping or frost damage.",
+      "Box rust and several root rots also occur, though they are much less common in gardens.",
+      "H:Pests",
+      "LIST:Box tree caterpillar: green-and-black caterpillars that can strip a plant in days, often hidden in fine webbing. Now the most serious threat to box in Britain.|Box sucker: small green insects whose larvae cup the young shoots into a cabbage-like shape.|Spider mite: tiny mites that leave fine pale speckling on older leaves.|Box gall mite: causes small, cupped and distorted leaves.|Mussel scale: brown scale insects on older stems that weaken the plant over time.|Box leaf miner: the larvae leave yellow and blistered patches on the leaves.",
+      "H:Prevention",
+      "Healthy box has dark green leaves and bright new shoots in spring. Weak, stressed plants are far more vulnerable, so keep them well fed and well maintained, clip in dry weather and check them regularly. Where a problem does take hold, early diagnosis matters; our garden maintenance team is happy to take a look."
+    ],
+    "related": null
+  },
+  {
+    "slug": "go-organic-how-to-protect-your-garden-from-insects",
+    "title": "Go Organic: Protecting Your Garden from Pests",
+    "topic": "Plant health",
+    "season": "Spring",
+    "excerpt": "Early-spring habits that keep pests and weeds in check without harsh chemicals.",
+    "body": [
+      "When it comes to pests, prevention is far easier than cure. The time to start is early spring, as the beds are prepared for the growing season.",
+      "Acting early can keep a garden healthy and beautiful without harsh chemicals, which is better for wildlife and for the people, children and pets who enjoy it.",
+      "H:Gentle methods that work",
+      "Nematodes, microscopic organisms watered into the soil, are a natural control for slugs, ants, leatherjackets, vine weevils and chafer grubs, and are safe for people, pets and the wider environment.",
+      "Companion planting is another simple approach. In the vegetable garden, onions grown alongside carrots help mask the scent that draws carrot fly.",
+      "H:Weeds and soil",
+      "Weeds often tell you about your soil. If conifers, azaleas and camellias do well in your garden, the soil is probably acidic, and weeds such as horsetail that favour those conditions may follow. Testing the soil, and liming where a test shows a need, can tip the balance.",
+      "H:Feed for strength",
+      "Strong, healthy plants resist pests and disease far better. Natural feeds such as seaweed suit almost everything; iron helps lawns stay thick and green; and well-rotted manure or potash helps vegetables crop well.",
+      "If you would like help, our maintenance team is always happy to advise."
+    ],
+    "related": null
+  },
+  {
+    "slug": "slugs-and-snails",
+    "title": "Slugs and Snails: the Gardener’s Nightmare",
+    "topic": "Plant health",
+    "season": "Spring",
+    "excerpt": "Why prevention beats cure, and which plants slugs love, dislike or simply ignore.",
+    "body": [
+      "Left unchecked, slugs and snails can devastate a garden overnight. There are controls available, but the most lasting approach is to make your garden less inviting to them in the first place.",
+      "H:Their favourites",
+      "Slugs have healthy appetites and clear preferences. Plants they find hard to resist include:",
+      "LIST:Tagetes|Salvia|Calendula|Sunflowers (Helianthus)|Stocks (Matthiola)|Mint|Campanula|Lupins|Delphiniums|Chrysanthemums|Hostas|Violas",
+      "H:Plants they avoid",
+      "To protect the plants above, surround them with plants that slugs and snails dislike:",
+      "LIST:Lavender|Allium|Santolina|Alchemilla|Aquilegia|Astilbe|Pulmonaria|Heuchera|Hellebores|Vinca",
+      "H:Plants they ignore",
+      "A third group neither repels nor attracts them, so they are a safe choice anywhere:",
+      "LIST:Dianthus|Peonies|Gypsophila|Phlox|Saxifrage|Euphorbia|Hardy geraniums|Ferns",
+      "Other simple steps help too: water in the morning rather than the evening, clear away hiding places near vulnerable plants, and welcome natural predators such as frogs, toads, hedgehogs and birds."
+    ],
+    "related": null
+  },
+  {
+    "slug": "whats-wrong-with-my-plants",
+    "title": "What’s Wrong with My Plants? Part 1",
+    "topic": "Plant health",
+    "season": "Summer",
+    "excerpt": "How to read the signs of too much or too little nitrogen, potassium and phosphorus.",
+    "body": [
+      "Six elements matter most for healthy growth: nitrogen, potassium, phosphorus, magnesium, calcium and iron. When one is short or in excess, plants usually tell you. Part one covers the first three.",
+      "H:Nitrogen",
+      "Nitrogen builds leaves and stems and matters most during the growing season. Too little brings slow, weak growth, yellowing older leaves and stems that turn woody early. Too much produces lush, dark, oversized plants that flower late and are more vulnerable to cold and fungal disease.",
+      "H:Potassium",
+      "Potassium regulates water within the plant and supports drought tolerance, disease resistance and hardiness. A shortage shows as weak growth, late and pale flowers, and yellow or scorched edges on older leaves that later brown and curl. An excess often points to salty soil, which leaves plants wilting and dry.",
+      "H:Phosphorus",
+      "Phosphorus is vital for roots, flowers and seed. Shortage means poor, late flowering, weak fruiting, and dull bluish or purplish leaves; lower leaves may also turn orange.",
+      "A soil test is the surest way to confirm what is going on before you feed."
+    ],
+    "related": "whats-wrong-with-my-plants-part-2"
+  },
+  {
+    "slug": "whats-wrong-with-my-plants-part-2",
+    "title": "What’s Wrong with My Plants? Part 2",
+    "topic": "Plant health",
+    "season": "Summer",
+    "excerpt": "Spotting magnesium, calcium and iron shortages in garden plants.",
+    "body": [
+      "Part two of our guide to reading nutrient problems covers magnesium, calcium and iron.",
+      "H:Magnesium",
+      "Magnesium sits at the heart of chlorophyll. When it runs short, older leaves yellow between the veins while the veins stay green, and the leaf edges may turn red or brown and curl upward. Heavy rain on light soils, and too much potash feed, are common causes.",
+      "H:Calcium",
+      "Calcium shortages are often linked to very acid soil, irregular watering, or too much magnesium or potassium. Young leaves may be distorted and curled at the edges, roots weaken, and fruit can develop dark, sunken patches, as in blossom end rot on tomatoes.",
+      "H:Iron",
+      "Iron deficiency shows quickly in rhododendrons, camellias, hydrangeas, box and vines: the youngest leaves turn pale yellow while the veins stay green. It usually follows alkaline or chalky soil, waterlogging or poor drainage.",
+      "It can be hard to correct completely. Lowering the soil pH, watering lime-haters with rainwater rather than hard tap water, and using a chelated iron feed according to the pack can all help restore colour."
+    ],
+    "related": "whats-wrong-with-my-plants"
+  }
 ]

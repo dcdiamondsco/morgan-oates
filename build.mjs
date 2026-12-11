@@ -17,7 +17,7 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'u
 const site = read('site.json');
 const team = read('team.json');
 const projects = read('projects.json');
-const journal = read('journal.json').sort((a, b) => b.date.localeCompare(a.date));
+const journal = read('journal.json');
 const svc = read('services.json');
 const SRC = 'https://morganoates.co/thumbs/';
 const YEAR = new Date().getFullYear();
@@ -54,7 +54,6 @@ function pic(key, { alt = '', sizes = '100vw', cls = '', eager = false, style = 
 }
 const tel = `tel:${site.phoneTel}`;
 const mail = `mailto:${site.email}`;
-const dateFmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const para = (arr) => arr.map((t) => `<p>${esc(t)}</p>`).join('');
 
 /* ---------- layout ---------- */
@@ -65,6 +64,7 @@ const NAV = () => `
     <li><a class="nav__services" href="${href('london-landscape-gardening')}"${CUR === 'london-landscape-gardening' ? ' aria-current="page"' : ''}>Services</a></li>
     <li><a class="nav__gallery" href="${href('projects')}"${CUR === 'projects' ? ' aria-current="page"' : ''}>Gallery</a></li>
     <li><a class="nav__team" href="${href('west-london-landscape-gardeners')}"${CUR === 'west-london-landscape-gardeners' ? ' aria-current="page"' : ''}>The Team</a></li>
+    <li><a class="nav__journal" href="${href('blog')}"${CUR === 'blog' || CUR.startsWith('blog/') ? ' aria-current="page"' : ''}>Journal</a></li>
     <li><a class="nav__contact" href="${href('contact')}"${CUR === 'contact' ? ' aria-current="page"' : ''}>Contact</a></li>
   </ul>
 </nav>`;
@@ -313,7 +313,7 @@ function serviceBody(s) {
     return `<section class="prose__sec"><h2>${esc(sec.h)}</h2><div>${inner}</div></section>`;
   }).join('');
   const also = s.also ? `<section class="prose__sec"><h2>Specialist work</h2><div><ul class="linklist">${s.also.map((a) => `<li><a href="${href(svc.pages[a].path)}">${esc(svc.pages[a].title)}</a></li>`).join('')}</ul></div></section>` : '';
-  const jr = s.journal ? (() => { const a = journal.find((j) => j.slug === s.journal); return `<p class="note">From our journal (${dateFmt(a.date)}): <a href="${href('blog/' + a.slug)}">${esc(a.title)}</a></p>`; })() : '';
+  const jr = s.journal ? (() => { const a = journal.find((j) => j.slug === s.journal); return `<p class="note">From our journal: <a href="${href('blog/' + a.slug)}">${esc(a.title)}</a></p>`; })() : '';
   return `
 <section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Services', svc.overview.path], [s.title, null]])}
   <p class="kicker">${esc(s.kicker)}</p><h1>${esc(s.title)}</h1><p class="lede">${esc(s.lede)}</p></div></section>
@@ -482,21 +482,30 @@ add('west-london-landscape-gardeners', layout({
 </div>`
 }));
 
-// JOURNAL
-add('blog', layout({
-  title: 'Journal | Morgan Oates', path: 'blog', desc: 'Notes on garden design and gardening from the Morgan Oates archive, with original publication dates.',
-  body: `<section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Journal', null]])}<p class="kicker">Journal</p><h1>Journal</h1><p class="lede">Notes on design, planting and garden care, kept as a dated archive. Gardening advice here was written between 2014 and 2019 and has not been updated; treat it as background, not current guidance.</p></div></section>
-<div class="wrap"><ol class="jl">${journal.map((a) => `<li class="jl__i"><time datetime="${a.date}">${dateFmt(a.date)}</time><div><h2><a href="${href('blog/' + a.slug)}">${esc(a.title)}</a></h2><p>${esc(a.excerpt)}</p></div></li>`).join('')}</ol></div>${cta()}`
-}));
+// JOURNAL (live /blog URLs kept). Evergreen: no dates shown; grouped by topic, labelled by season.
+CUR = 'blog';
+const JTOPICS = [['Design', 'Design and the studio'], ['Studio', null], ['Seasonal', 'Christmas'], ['Garden care', 'Through the seasons'], ['Plant health', 'Plant health']];
+{
+  const groups = [];
+  JTOPICS.forEach(([t, h]) => { const items = journal.filter((a) => a.topic === t); if (!items.length) return; if (h || !groups.length) groups.push({ h: h || t, items: [...items] }); else groups[groups.length - 1].items.push(...items); });
+  add('blog', layout({
+    title: 'Journal | Garden design and garden care notes | Morgan Oates', path: 'blog', desc: 'Notes from Morgan Oates on garden design, seasonal garden care and plant health, from choosing a designer to lifting dahlias and keeping box healthy.',
+    body: `<section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Journal', null]])}<p class="kicker">Journal</p><h1>Journal</h1><p class="lede">Notes on design, planting and looking after a garden through the year.</p></div></section>
+<div class="wrap jgroups">${groups.map((g, gi) => `<section class="jg" aria-labelledby="jg-${gi}"><h2 class="jg__h" id="jg-${gi}">${esc(g.h)}</h2><ol class="jl">${g.items.map((a) => `<li class="jl__i"><span class="jl__s">${esc(a.season)}</span><div><h3><a href="${href('blog/' + a.slug)}">${esc(a.title)}</a></h3><p>${esc(a.excerpt)}</p></div></li>`).join('')}</ol></section>`).join('')}</div>${cta()}`
+  }));
+}
 journal.forEach((a) => {
-  const body = a.body.map((t) => t.startsWith('LIST:') ? `<ul>${t.slice(5).split('|').map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(t)}</p>`).join('');
+  CUR = `blog/${a.slug}`;
+  const body = a.body.map((t) => t.startsWith('LIST:') ? `<ul>${t.slice(5).split('|').map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : t.startsWith('H:') ? `<h2>${esc(t.slice(2))}</h2>` : `<p>${esc(t)}</p>`).join('');
   const sib = journal.find((j) => j.slug === a.related);
   const r = a.related && (proj[a.related] ? `<p class="note">See the garden: <a href="${href('projects/' + a.related)}">${esc(proj[a.related].title)}</a></p>` : sib ? `<p class="note">Also in this series: <a href="${href('blog/' + sib.slug)}">${esc(sib.title)}</a></p>` : `<p class="note">Related: <a href="${href(a.related)}">${esc(svc.pages.design.title)}</a></p>`);
+  const more = journal.filter((j) => j.slug !== a.slug && j.topic === a.topic && j.slug !== a.related).slice(0, 3);
+  const isCare = ['Garden care', 'Plant health', 'Seasonal'].includes(a.topic);
   add(`blog/${a.slug}`, layout({
     title: `${a.title} | Morgan Oates Journal`, desc: a.excerpt, path: `blog/${a.slug}`,
-    ld: { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, datePublished: a.date, author: { '@type': 'Organization', name: site.legalName }, publisher: { '@type': 'Organization', name: site.legalName } },
-    body: `<article><section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Journal', 'blog'], [a.title, null]])}<p class="kicker">Archive · <time datetime="${a.date}">${dateFmt(a.date)}</time></p><h1>${esc(a.title)}</h1></div></section>
-<div class="wrap art"><div class="art__body">${body}${r || ''}</div><aside class="art__aside"><p><strong>From the archive.</strong> First published on ${dateFmt(a.date)} and not updated since. Please treat any advice as background and check current guidance before acting on it.</p></aside></div></article>${cta()}`
+    ld: { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.excerpt, author: { '@type': 'Organization', name: site.legalName }, publisher: { '@type': 'Organization', name: site.legalName } },
+    body: `<article><section class="phead"><div class="wrap">${crumbs([['Home', ''], ['Journal', 'blog'], [a.title, null]])}<p class="kicker">${esc(a.topic)} · ${esc(a.season)}</p><h1>${esc(a.title)}</h1><p class="lede">${esc(a.excerpt)}</p></div></section>
+<div class="wrap art"><div class="art__body">${body}${r || ''}</div><aside class="art__aside"><p><strong>${isCare ? 'Would rather leave it to us?' : 'Planning a garden?'}</strong> ${isCare ? 'Our maintenance team looks after gardens all year round.' : 'We design and build gardens across the Cotswolds, Oxfordshire and London.'} <a href="${href('contact')}">Get in touch</a>.</p>${more.length ? `<h2 class="art__mh">More in the journal</h2><ul class="art__more">${more.map((m) => `<li><a href="${href('blog/' + m.slug)}">${esc(m.title)}</a></li>`).join('')}</ul>` : ''}</aside></div></article>${cta()}`
   }));
 });
 

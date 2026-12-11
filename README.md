@@ -17,7 +17,7 @@ Pushing to `main` runs `.github/workflows/preview.yml`, which fetches the photos
 ## Editing content (all in `content/`)
 - **Projects** `projects.json`: one object per garden. `images` is a space-separated list of file names (without `.jpg`) from `assets/images/projects/<slug>/`; the width and height are read from the `-900x600` suffix. `credits` and `facts` are `[label, value]` pairs: add only what is verified. `hero` is the opening image, `cover` an optional different image for cards. `related` is the slug of another project. The gallery layout is automatic: portraits pair up, landscapes alternate left and right, panoramas run full width.
 - **New project:** add the images to `assets/images/projects/<new-slug>/`, add an object to `projects.json`, rebuild. The page, index card and sitemap entry appear automatically.
-- **Team** `team.json`; **services** `services.json` (page copy, steps, maintenance schedule); **journal** `journal.json` (keep the original `date`; one paragraph per array item; a string starting `LIST:` with `|` separators makes a bullet list); **site-wide details** `site.json` (email, phone, form endpoint, Vimeo id).
+- **Team** `team.json`; **services** `services.json` (page copy, steps, maintenance schedule); **journal** `journal.json` (no dates shown; `topic` groups posts on the index (Design, Studio, Seasonal, Garden care, Plant health), `season` is the label; one paragraph per array item; `H:` starts a subheading; a string starting `LIST:` with `|` separators makes a bullet list); **site-wide details** `site.json` (email, phone, form endpoint, Vimeo id).
 - **Redirects** `content/_redirects` (Netlify/Cloudflare format; translate for other hosts).
 - **Style** `assets/css/site.css`; **behaviour** `assets/js/site.js`.
 
