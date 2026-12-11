@@ -393,7 +393,7 @@
     "hl": "Design, build",
     "em": "and care.",
     "sub": "Garden design, landscaping and maintenance, offered together or on their own.",
-    "intro": "Some clients bring us a garden to design. Others bring a design to build, or an established garden to keep. Our own team carries the work from the first site meeting to the finished garden, and keeps looking after it afterwards.",
+    "intro": "",
     "hero": [
       [
         "photos/gallery-07-kew-1800x1201",
@@ -524,8 +524,8 @@
             "A raised rectangular pool with a bronze geese sculpture, a driftwood ring and clipped hedging"
           ],
           [
-            "photos/svc-pond-697x268",
-            "A round brick-edged pond with a small fountain, set in shade planting beside a timber deck"
+            "photos/water-feature-garden-1350x1800",
+            "A circular timber water feature surrounded by hydrangeas and layered evergreen planting"
           ],
           [
             "photos/svc-water-bowl-697x268",
@@ -601,3 +601,4 @@
     ]
   }
 }
+

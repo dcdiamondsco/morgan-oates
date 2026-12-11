@@ -30,7 +30,8 @@ let CUR = ''; // path of the page being rendered ('' = home)
 const rel = (to) => '../'.repeat(CUR.split('/').filter(Boolean).length) + to;
 const areas = read('areas.json');
 const LOCAL_ONLY = new Set(['london-landscape-gardening', 'london-garden-designers', 'london-landscape-gardening/west-london-landscape-gardening-services', 'london-landscape-gardening/garden-irrigation', 'london-landscape-gardening/garden-lighting', 'london-landscape-gardening/living-walls', 'london-landscape-gardening/west-london-garden-maintenance', 'privacy', 'terms', 'contact', 'projects', 'west-london-landscape-gardeners', 'oxfordshire', 'london']);
-const href = (to) => (to && !LOCAL_ONLY.has(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
+const isLocal = (to) => LOCAL_ONLY.has(to) || to === 'blog' || to.startsWith('blog/');
+const href = (to) => (to && !isLocal(to) ? 'https://morganoates.co/' + to : LINKS === 'files' ? rel(to ? to + '/index.html' : 'index.html') : '/' + to);
 const asset = (to) => (LINKS === 'files' ? rel(to) : '/' + to);
 
 // Google Tag Manager (container id in content/site.json). Plain install: no consent banner, by the owner's choice.
@@ -345,7 +346,7 @@ for (const s of Object.values(svc.pages)) {
 <header class="wrap sx__head">
   <p class="sx__k sx-in">Services</p>
   <h1 class="sx__h">${words('Design, build')} <em>${words('and care.')}</em></h1>
-  <p class="sx__intro sx-in" style="--d:6">${esc(sp.intro)}</p>
+  ${sp.intro ? `<p class="sx__intro sx-in" style="--d:6">${esc(sp.intro)}</p>` : ''}
 </header>
 <section class="sx__menu"><div class="sx__bg" aria-hidden="true">${floats}</div>
 <nav class="wrap sx__index" aria-label="Our services"><ul class="sx__list">${rows}</ul></nav></section>
@@ -581,3 +582,4 @@ fs.writeFileSync(path.join(OUT, '_headers'), `/*\n  X-Content-Type-Options: nosn
 fs.writeFileSync(path.join(OUT, '_redirects'), fs.readFileSync(path.join(ROOT, 'content/_redirects'), 'utf8'));
 fs.writeFileSync(path.join(ROOT, 'docs/asset-manifest.json'), JSON.stringify({ note: 'Every photograph used by the site. Source files are on morganoates.co (maximum width available there: 900px; homepage slideshow images up to 1400px). Permission to reuse must be confirmed by the owner.', images: [...manifest.values()].sort((a, b) => a.key.localeCompare(b.key)) }, null, 1));
 console.log(`built ${pages.length} pages, ${manifest.size} images → ${OUT} (images:${IMAGE_MODE}, links:${LINKS}, ${LAUNCH ? 'LAUNCH' : 'noindex preview'})`);
+
